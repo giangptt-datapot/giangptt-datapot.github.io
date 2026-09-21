@@ -8,7 +8,6 @@ export const profile = {
   name: "Phạm Thị Thùy Giang",
   initials: "PTG",
   role: { vi: "Business Analyst", en: "Business Analyst" },
-  company: "Datapot",
   portraitUrl: "/assets/img/portrait.jpg",
   email: "thuygiang0902.nb@gmail.com",
   linkedin: "https://linkedin.com/in/thuygiang0902",
@@ -18,26 +17,26 @@ export const profile = {
 
 export const highlights = [
   {
-    value: "944",
-    label: { vi: "commits trên 2 hệ thống production", en: "commits across 2 production systems" },
-  },
-  {
-    value: "322",
-    label: { vi: "pull request đã merge", en: "pull requests merged" },
+    value: "2",
+    label: { vi: "hệ thống production đã đóng góp", en: "production systems contributed to" },
   },
   {
     value: "155",
-    label: { vi: "issue phân tích & tạo", en: "issues analyzed & authored" },
+    label: { vi: "issue / yêu cầu đã phân tích và theo dõi", en: "issues / requirements analyzed & tracked" },
   },
   {
-    value: "2",
-    label: { vi: "hệ thống đang vận hành thật", en: "systems in active production use" },
+    value: "322",
+    label: { vi: "PR phối hợp triển khai", en: "PRs coordinated & shipped" },
+  },
+  {
+    value: "944",
+    label: { vi: "đóng góp kỹ thuật trực tiếp (commits)", en: "hands-on technical contributions (commits)" },
   },
 ];
 
 export const highlightNote = {
-  vi: "Số liệu ghi nhận từ hoạt động đóng góp trực tiếp trên GitHub, 02/2026 – hiện tại.",
-  en: "Figures reflect direct contribution activity on GitHub, Feb 2026 – present.",
+  vi: "Số liệu phản ánh hoạt động phân tích, phối hợp phát triển và triển khai hệ thống trong giai đoạn 02/2026 – hiện tại.",
+  en: "Figures reflect analysis, development coordination and delivery activity across the period Feb 2026 – present.",
 };
 
 export const journey = [
@@ -59,7 +58,7 @@ export const journey = [
   },
   {
     time: { vi: "02/2026 – hiện tại", en: "Feb 2026 – present" },
-    title: { vi: "Business Analyst @ Datapot", en: "Business Analyst @ Datapot" },
+    title: { vi: "Business Analyst", en: "Business Analyst" },
     desc: {
       vi: "Phân tích nghiệp vụ và audit hệ thống cho nền tảng vận hành trung tâm đào tạo nghề — từ đặc tả yêu cầu đến trực tiếp xây dựng tính năng.",
       en: "Business analysis and system audits for a vocational-training operations platform — from requirements to features I help build myself.",
@@ -69,8 +68,8 @@ export const journey = [
     time: { vi: "02/2026 – hiện tại", en: "Feb 2026 – present" },
     title: { vi: "Tham gia xây dựng hệ thống thực tế", en: "Building real production systems" },
     desc: {
-      vi: "Đóng góp trực tiếp trên Datapot Operations Platform và Datapot Website — từ Learner/Trainer Portal đến tích hợp Microsoft Teams/Graph và pipeline nội dung.",
-      en: "Direct contributions to the Datapot Operations Platform and Datapot Website — from the Learner/Trainer Portal to Microsoft Teams/Graph integration and content pipelines.",
+      vi: "Đóng góp trực tiếp trên một nền tảng vận hành trung tâm đào tạo nghề và website tuyển sinh liên quan — từ Learner/Trainer Portal đến tích hợp Microsoft Teams/Graph và pipeline nội dung.",
+      en: "Direct contributions to a vocational-training operations platform and its companion admissions website — from the Learner/Trainer Portal to Microsoft Teams/Graph integration and content pipelines.",
     },
   },
 ];
@@ -78,6 +77,10 @@ export const journey = [
 export const expertise = [
   {
     title: { vi: "Business Analysis", en: "Business Analysis" },
+    desc: {
+      vi: "Làm rõ những vấn đề nghiệp vụ còn mơ hồ, chuyển hoá thành scope, flow và acceptance criteria mà một đội ngũ có thể triển khai được ngay.",
+      en: "Turning ambiguous business problems into scope, flows and acceptance criteria a team can actually build against.",
+    },
     items: [
       { vi: "Phân tích yêu cầu nghiệp vụ (BRD/FRD, use-case, flow mapping)", en: "Business requirements analysis (BRD/FRD, use cases, flow mapping)" },
       { vi: "Audit hệ thống & schema dữ liệu", en: "System and data-schema audits" },
@@ -88,6 +91,10 @@ export const expertise = [
   },
   {
     title: { vi: "Product & Operations", en: "Product & Operations" },
+    desc: {
+      vi: "Thiết kế và theo dõi các quy trình vận hành hằng ngày, kết nối nhu cầu thực tế của người vận hành với trải nghiệm sản phẩm.",
+      en: "Designing and following through on day-to-day operating processes, connecting real operator needs with the product experience.",
+    },
     items: [
       { vi: "RBAC & phân quyền hệ thống", en: "RBAC & system permissions" },
       { vi: "Tối ưu vận hành trung tâm đào tạo: lịch học, điểm danh, bài tập", en: "Training-center operations: scheduling, attendance, assignments" },
@@ -97,6 +104,10 @@ export const expertise = [
   },
   {
     title: { vi: "Data & BI", en: "Data & BI" },
+    desc: {
+      vi: "Dùng dữ liệu để kiểm tra chất lượng, phát hiện điểm nghẽn vận hành và hỗ trợ ra quyết định — không chỉ dừng ở việc dựng báo cáo.",
+      en: "Using data to check quality, surface operational bottlenecks and support decisions — not just building reports.",
+    },
     items: [
       { vi: "SQL cho phân tích dữ liệu", en: "SQL for data analysis" },
       { vi: "Power BI / Microsoft Fabric (Direct Lake, PBIP)", en: "Power BI / Microsoft Fabric (Direct Lake, PBIP)" },
@@ -107,6 +118,10 @@ export const expertise = [
   },
   {
     title: { vi: "Technical Collaboration", en: "Technical Collaboration" },
+    desc: {
+      vi: "Làm việc trực tiếp trong codebase cùng kỹ sư để rút ngắn khoảng cách giữa yêu cầu nghiệp vụ và tính năng chạy thật trên production.",
+      en: "Working directly in the codebase alongside engineers to shorten the distance between a business requirement and a feature actually running in production.",
+    },
     items: [
       { vi: "Next.js / TypeScript, PostgreSQL / Drizzle ORM", en: "Next.js / TypeScript, PostgreSQL / Drizzle ORM" },
       { vi: "Microsoft Graph & Teams API (điểm danh tự động)", en: "Microsoft Graph & Teams API (automated attendance)" },
@@ -123,9 +138,9 @@ export const expertise = [
 export const projects = [
   {
     slug: "datapot-operations-platform",
-    kicker: { vi: "Ops Platform · Datapot", en: "Ops Platform · Datapot" },
-    name: "Datapot Operations Platform",
-    company: "Datapot",
+    kicker: { vi: "Sản phẩm vận hành · EdTech", en: "Operations product · EdTech" },
+    name: { vi: "Nền tảng vận hành cho trung tâm đào tạo nghề", en: "Vocational-training operations platform" },
+    company: "EdTech",
     time: { vi: "02/2026 – hiện tại", en: "Feb 2026 – present" },
     role: { vi: "Business Analyst · Top 2 contributor", en: "Business Analyst · Top 2 contributor" },
     summary: {
@@ -149,8 +164,8 @@ export const projects = [
       { vi: "CMS/MCP & RBAC: mở rộng write surface, fix phân quyền finance", en: "CMS/MCP & RBAC: extended the write surface, fixed finance permission issues" },
     ],
     outcome: {
-      vi: "[Cập nhật business outcome — ví dụ thời gian xử lý vận hành giảm bao nhiêu, số lớp học/học viên đang chạy qua hệ thống]",
-      en: "[Update business outcome — e.g. reduction in operational processing time, number of classes/learners now running on the system]",
+      vi: "Hợp nhất các luồng vận hành cốt lõi — lớp học, điểm danh, học viên, giảng viên, CRM — trên một nền tảng duy nhất, giảm phụ thuộc vào thao tác và đối soát thủ công.",
+      en: "Unified the core operating flows — classes, attendance, learners, trainers, CRM — onto a single platform, reducing reliance on manual work and reconciliation.",
     },
     evidence: [
       { value: "839", label: { vi: "commits", en: "commits" } },
@@ -161,14 +176,14 @@ export const projects = [
   },
   {
     slug: "datapot-website-cms",
-    kicker: { vi: "Website · Datapot Academy", en: "Website · Datapot Academy" },
-    name: "Datapot Website (Next.js 16)",
-    company: "Datapot Academy",
+    kicker: { vi: "Website công khai · EdTech", en: "Public website · EdTech" },
+    name: { vi: "Nền tảng website tuyển sinh & quản trị nội dung (Next.js 16)", en: "Admissions & content website platform (Next.js 16)" },
+    company: "EdTech",
     time: { vi: "06/2026 – 08/2026", en: "Jun 2026 – Aug 2026" },
     role: { vi: "Core contributor", en: "Core contributor" },
     summary: {
-      vi: "Website tuyển sinh & nội dung công khai của Datapot Academy, tách riêng khỏi ops platform nội bộ.",
-      en: "Datapot Academy's public admissions and content website, split out from the internal ops platform.",
+      vi: "Website tuyển sinh & nội dung công khai, tách riêng khỏi nền tảng vận hành nội bộ.",
+      en: "A public admissions and content website, split out from the internal operations platform.",
     },
     problem: {
       vi: "Website tuyển sinh cần tách khỏi hệ thống vận hành nội bộ, đồng thời xử lý nợ kỹ thuật phát sinh khi migrate nội dung từ WordPress sang nền tảng mới.",
@@ -186,8 +201,8 @@ export const projects = [
       { vi: "Release management: chủ trì nhiều đợt promote dev → main go-live", en: "Release management: led multiple dev → main go-live promotions" },
     ],
     outcome: {
-      vi: "[Cập nhật business outcome — ví dụ số redirect được chuẩn hoá, tác động SEO/traffic]",
-      en: "[Update business outcome — e.g. number of redirects standardized, SEO/traffic impact]",
+      vi: "Tách website tuyển sinh khỏi hệ thống vận hành nội bộ và chuẩn hoá pipeline redirect, hỗ trợ quá trình chuyển đổi nội dung và release ổn định hơn.",
+      en: "Separated the admissions website from the internal operations system and standardized the redirect pipeline, supporting a more stable content migration and release process.",
     },
     evidence: [
       { value: "105", label: { vi: "commits", en: "commits" } },
@@ -199,8 +214,8 @@ export const projects = [
   {
     slug: null,
     kicker: { vi: "Dự án doanh nghiệp · ERP", en: "Enterprise project · ERP" },
-    name: { vi: "Xây dựng hệ thống ERP cho công ty thời trang HX", en: "ERP system for fashion company HX" },
-    company: "HX",
+    name: { vi: "Xây dựng hệ thống ERP cho doanh nghiệp thời trang", en: "ERP system for a fashion retail company" },
+    company: { vi: "Thời trang · Bán lẻ", en: "Fashion retail" },
     time: { vi: "01/2025 – 06/2025", en: "Jan 2025 – Jun 2025" },
     role: { vi: "Business Analyst, Data Analyst", en: "Business Analyst, Data Analyst" },
     summary: {
@@ -222,8 +237,8 @@ export const projects = [
       { vi: "Trực quan hóa dữ liệu bằng Power BI hỗ trợ doanh nghiệp ra quyết định", en: "Built Power BI visualizations to support business decision-making" },
     ],
     outcome: {
-      vi: "[Cập nhật business outcome]",
-      en: "[Update business outcome]",
+      vi: "Hỗ trợ doanh nghiệp chuẩn hoá dữ liệu và quy trình Tài chính – Sản phẩm khi chuyển sang hệ thống ERP mới.",
+      en: "Helped the company standardize Finance–Product data and processes while moving onto the new ERP system.",
     },
     evidence: [],
     hasDetailPage: false,
@@ -231,8 +246,8 @@ export const projects = [
   {
     slug: null,
     kicker: { vi: "Dự án doanh nghiệp · Tài chính", en: "Enterprise project · Finance" },
-    name: { vi: "Hệ thống quản trị và phân tích tài chính cho tập đoàn X", en: "Financial management & analytics system for Corporation X" },
-    company: { vi: "Tập đoàn X", en: "Corporation X" },
+    name: { vi: "Hệ thống quản trị và phân tích tài chính cho một tập đoàn đa ngành", en: "Financial management & analytics system for a multi-industry group" },
+    company: { vi: "Tập đoàn đa ngành", en: "Multi-industry group" },
     time: { vi: "09/2024 – 01/2025", en: "Sep 2024 – Jan 2025" },
     role: { vi: "Business Analyst, Data Analyst", en: "Business Analyst, Data Analyst" },
     summary: {
@@ -253,8 +268,8 @@ export const projects = [
       { vi: "Công nghệ: SQL Server, Power BI", en: "Technology: SQL Server, Power BI" },
     ],
     outcome: {
-      vi: "[Cập nhật business outcome]",
-      en: "[Update business outcome]",
+      vi: "Cung cấp một góc nhìn tài chính hợp nhất trên các công ty thành viên, thay thế báo cáo rời rạc theo từng đơn vị.",
+      en: "Delivered a unified financial view across member companies, replacing fragmented per-entity reporting.",
     },
     evidence: [],
     hasDetailPage: false,
