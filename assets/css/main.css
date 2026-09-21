@@ -361,44 +361,6 @@ a { color: inherit; }
 .social-link[aria-disabled="true"]:hover { color: var(--color-text-faint); border-bottom-color: transparent; }
 
 /* =========================================================
-   Highlight strip
-   ========================================================= */
-.highlight-strip {
-  padding: 30px 0;
-  border-top: 1px solid var(--color-border);
-  border-bottom: 1px solid var(--color-border);
-  background: var(--color-bg-soft);
-}
-
-.highlight-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 24px;
-}
-
-.highlight-item { text-align: left; }
-
-.highlight-value {
-  font-family: var(--font-mono);
-  font-size: 1.7rem;
-  font-weight: 700;
-  color: var(--color-accent);
-  display: block;
-}
-
-.highlight-label {
-  font-size: 0.82rem;
-  color: var(--color-text-faint);
-  margin-top: 4px;
-}
-
-.highlight-note {
-  margin: 16px 0 0;
-  font-size: 0.78rem;
-  color: var(--color-text-faint);
-}
-
-/* =========================================================
    Sections (generic)
    ========================================================= */
 .section { padding: 88px 0; }
@@ -592,19 +554,6 @@ a { color: inherit; }
 .case-study-block ul { padding-left: 18px; }
 .case-study-block li { margin-bottom: 8px; }
 .case-study-block li:last-child { margin-bottom: 0; }
-
-.case-study-evidence {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 20px;
-  margin-top: 20px;
-  padding-top: 20px;
-  border-top: 1px solid var(--color-border);
-  font-size: 0.86rem;
-  color: var(--color-text-muted);
-}
-
-.case-study-evidence strong { color: var(--color-text); font-family: var(--font-mono); }
 
 .case-study-footer {
   margin-top: 20px;
@@ -1054,8 +1003,6 @@ html.reveal-enabled .reveal.is-visible { opacity: 1; transform: translateY(0); }
   .hero-grid { grid-template-columns: 1fr; gap: 28px; }
   .portrait-frame { max-width: 220px; margin: 0 auto; }
   .hero-actions, .hero-socials { justify-content: flex-start; }
-
-  .highlight-grid { grid-template-columns: repeat(2, 1fr); gap: 24px 16px; }
 
   .section { padding: 56px 0; }
   .expertise-grid { grid-template-columns: 1fr; }

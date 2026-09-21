@@ -6,37 +6,13 @@
 
 export const profile = {
   name: "Phạm Thị Thùy Giang",
-  initials: "PTG",
+  initials: "TG",
   role: { vi: "Business Analyst", en: "Business Analyst" },
   portraitUrl: "/assets/img/portrait.jpg",
   email: "thuygiang0902.nb@gmail.com",
   linkedin: "https://linkedin.com/in/thuygiang0902",
   github: "https://github.com/giangptt-datapot",
   cvUrl: "/assets/cv/CV-Pham-Thi-Thuy-Giang.pdf",
-};
-
-export const highlights = [
-  {
-    value: "2",
-    label: { vi: "hệ thống production đã đóng góp", en: "production systems contributed to" },
-  },
-  {
-    value: "155",
-    label: { vi: "issue / yêu cầu đã phân tích và theo dõi", en: "issues / requirements analyzed & tracked" },
-  },
-  {
-    value: "322",
-    label: { vi: "PR phối hợp triển khai", en: "PRs coordinated & shipped" },
-  },
-  {
-    value: "944",
-    label: { vi: "đóng góp kỹ thuật trực tiếp (commits)", en: "hands-on technical contributions (commits)" },
-  },
-];
-
-export const highlightNote = {
-  vi: "Số liệu phản ánh hoạt động phân tích, phối hợp phát triển và triển khai hệ thống trong giai đoạn 02/2026 – hiện tại.",
-  en: "Figures reflect analysis, development coordination and delivery activity across the period Feb 2026 – present.",
 };
 
 export const journey = [
@@ -167,11 +143,6 @@ export const projects = [
       vi: "Hợp nhất các luồng vận hành cốt lõi — lớp học, điểm danh, học viên, giảng viên, CRM — trên một nền tảng duy nhất, giảm phụ thuộc vào thao tác và đối soát thủ công.",
       en: "Unified the core operating flows — classes, attendance, learners, trainers, CRM — onto a single platform, reducing reliance on manual work and reconciliation.",
     },
-    evidence: [
-      { value: "839", label: { vi: "commits", en: "commits" } },
-      { value: "269 / 286", label: { vi: "PR merged / mở", en: "PRs merged / opened" } },
-      { value: "144", label: { vi: "issue phân tích & tạo", en: "issues analyzed & authored" } },
-    ],
     hasDetailPage: true,
   },
   {
@@ -204,11 +175,6 @@ export const projects = [
       vi: "Tách website tuyển sinh khỏi hệ thống vận hành nội bộ và chuẩn hoá pipeline redirect, hỗ trợ quá trình chuyển đổi nội dung và release ổn định hơn.",
       en: "Separated the admissions website from the internal operations system and standardized the redirect pipeline, supporting a more stable content migration and release process.",
     },
-    evidence: [
-      { value: "105", label: { vi: "commits", en: "commits" } },
-      { value: "53 / 55", label: { vi: "PR merged / mở", en: "PRs merged / opened" } },
-      { value: "11", label: { vi: "issue phân tích & tạo", en: "issues analyzed & authored" } },
-    ],
     hasDetailPage: true,
   },
   {
@@ -240,7 +206,6 @@ export const projects = [
       vi: "Hỗ trợ doanh nghiệp chuẩn hoá dữ liệu và quy trình Tài chính – Sản phẩm khi chuyển sang hệ thống ERP mới.",
       en: "Helped the company standardize Finance–Product data and processes while moving onto the new ERP system.",
     },
-    evidence: [],
     hasDetailPage: false,
   },
   {
@@ -271,7 +236,6 @@ export const projects = [
       vi: "Cung cấp một góc nhìn tài chính hợp nhất trên các công ty thành viên, thay thế báo cáo rời rạc theo từng đơn vị.",
       en: "Delivered a unified financial view across member companies, replacing fragmented per-entity reporting.",
     },
-    evidence: [],
     hasDetailPage: false,
   },
 ];

@@ -1,8 +1,6 @@
 import { t } from "./i18n.js";
 import {
   profile,
-  highlights,
-  highlightNote,
   journey,
   expertise,
   projects,
@@ -82,23 +80,6 @@ function renderHeroSocials(lang) {
 export function renderHero(lang) {
   renderPortrait(lang);
   renderHeroSocials(lang);
-}
-
-export function renderHighlights(lang) {
-  const grid = el("highlight-grid");
-  if (grid) {
-    grid.innerHTML = highlights
-      .map(
-        (h) => `
-      <div class="highlight-item">
-        <span class="highlight-value">${h.value}</span>
-        <span class="highlight-label">${t(h.label, lang)}</span>
-      </div>`
-      )
-      .join("");
-  }
-  const note = el("highlight-note");
-  if (note) note.textContent = t(highlightNote, lang);
 }
 
 export function renderJourney(lang) {
@@ -197,11 +178,6 @@ function caseStudyMarkup(p, lang, { teaser = false } = {}) {
             <p class="${p.outcome.vi.startsWith("[") ? "placeholder" : ""}">${t(p.outcome, lang)}</p>
           </div>
         </div>
-        ${
-          p.evidence.length
-            ? `<div class="case-study-evidence">${p.evidence.map((e) => `<span><strong>${e.value}</strong> ${t(e.label, lang)}</span>`).join("")}</div>`
-            : ""
-        }
         ${detailLink ? `<div class="case-study-footer">${detailLink}</div>` : ""}
       </article>`;
 }
