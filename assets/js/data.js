@@ -42,10 +42,10 @@ export const highlightNote = {
 export const journey = [
   {
     time: { vi: "09/2021 – 07/2025", en: "Sep 2021 – Jul 2025" },
-    title: { vi: "Hệ thống thông tin quản lý · Đại học Bách khoa Hà Nội", en: "Management Information Systems · Hanoi University of Science and Technology" },
+    title: { vi: "Hệ thống thông tin quản lý · Trường đại học kỹ thuật tại Hà Nội", en: "Management Information Systems · Technical university in Hanoi" },
     desc: {
-      vi: "Học Hệ thống thông tin quản lý tại Khoa Toán Tin; tham gia Tổ Hỗ trợ triển khai Hệ thống iCTSV và giữ vai trò Trưởng mảng Truyền thông.",
-      en: "Studied Management Information Systems at the School of Applied Mathematics & Informatics; part of the iCTSV system rollout team and led its Communications division.",
+      vi: "Học Hệ thống thông tin quản lý; tham gia đội hỗ trợ triển khai hệ thống sinh viên và giữ vai trò Trưởng mảng Truyền thông.",
+      en: "Studied Management Information Systems; supported a student-system rollout and led its communications workstream.",
     },
   },
   {
@@ -58,18 +58,18 @@ export const journey = [
   },
   {
     time: { vi: "02/2026 – hiện tại", en: "Feb 2026 – present" },
-    title: { vi: "Business Analyst", en: "Business Analyst" },
+    title: { vi: "Business Analyst độc lập", en: "Independent Business Analyst" },
     desc: {
-      vi: "Phân tích nghiệp vụ và audit hệ thống cho nền tảng vận hành trung tâm đào tạo nghề — từ đặc tả yêu cầu đến trực tiếp xây dựng tính năng.",
-      en: "Business analysis and system audits for a vocational-training operations platform — from requirements to features I help build myself.",
+      vi: "Phân tích nghiệp vụ, thiết kế quy trình và theo dõi giải pháp từ đặc tả yêu cầu đến QA/UAT, release và phản hồi sau production.",
+      en: "Business analysis, process design, and end-to-end delivery follow-through—from requirements through QA/UAT, release, and production feedback.",
     },
   },
   {
     time: { vi: "02/2026 – hiện tại", en: "Feb 2026 – present" },
-    title: { vi: "Tham gia xây dựng hệ thống thực tế", en: "Building real production systems" },
+    title: { vi: "Triển khai giải pháp trên production", en: "Delivering solutions into production" },
     desc: {
-      vi: "Đóng góp trực tiếp trên một nền tảng vận hành trung tâm đào tạo nghề và website tuyển sinh liên quan — từ Learner/Trainer Portal đến tích hợp Microsoft Teams/Graph và pipeline nội dung.",
-      en: "Direct contributions to a vocational-training operations platform and its companion admissions website — from the Learner/Trainer Portal to Microsoft Teams/Graph integration and content pipelines.",
+      vi: "Kết nối business, data và engineering khi triển khai nền tảng vận hành và website công khai—từ portal người dùng, tích hợp Microsoft Graph đến pipeline nội dung.",
+      en: "Connecting business, data, and engineering while delivering an operations platform and public website—from user portals and Microsoft Graph integration to content pipelines.",
     },
   },
 ];
@@ -126,7 +126,7 @@ export const expertise = [
       { vi: "Next.js / TypeScript, PostgreSQL / Drizzle ORM", en: "Next.js / TypeScript, PostgreSQL / Drizzle ORM" },
       { vi: "Microsoft Graph & Teams API (điểm danh tự động)", en: "Microsoft Graph & Teams API (automated attendance)" },
       { vi: "Git / GitHub — quản lý issue, review PR, điều phối release", en: "Git / GitHub — issue management, PR review, release coordination" },
-      { vi: "Làm việc trực tiếp trên codebase thật cùng kỹ sư; AI-assisted development (Claude Code)", en: "Working directly in the codebase alongside engineers; AI-assisted development (Claude Code)" },
+      { vi: "Làm việc trực tiếp trên codebase thật cùng kỹ sư; AI-assisted development", en: "Working directly in the codebase alongside engineers; AI-assisted development" },
     ],
   },
 ];
@@ -142,10 +142,10 @@ export const projects = [
     name: { vi: "Nền tảng vận hành cho trung tâm đào tạo nghề", en: "Vocational-training operations platform" },
     company: "EdTech",
     time: { vi: "02/2026 – hiện tại", en: "Feb 2026 – present" },
-    role: { vi: "Business Analyst · Top 2 contributor", en: "Business Analyst · Top 2 contributor" },
+    role: { vi: "Business Analyst · Delivery contributor", en: "Business Analyst · Delivery contributor" },
     summary: {
-      vi: "Nền tảng vận hành dạng event-driven modular monolith cho trung tâm đào tạo nghề — LMS, Trainer/Learner Portal, CRM, CMS.",
-      en: "An event-driven modular-monolith operations platform for a vocational-training center — LMS, Trainer/Learner Portal, CRM, CMS.",
+      vi: "Nền tảng vận hành hợp nhất các luồng LMS, cổng dành cho giảng viên và học viên, CRM và quản trị nội dung.",
+      en: "An operations platform unifying LMS workflows, trainer and learner portals, CRM, and content management.",
     },
     problem: {
       vi: "Trung tâm đào tạo cần một nền tảng vận hành hợp nhất — lớp học, điểm danh, học viên, giảng viên, CRM — thay vì rời rạc qua nhiều công cụ và quy trình thủ công.",
@@ -180,21 +180,21 @@ export const projects = [
     name: { vi: "Nền tảng website tuyển sinh & quản trị nội dung (Next.js 16)", en: "Admissions & content website platform (Next.js 16)" },
     company: "EdTech",
     time: { vi: "06/2026 – 08/2026", en: "Jun 2026 – Aug 2026" },
-    role: { vi: "Core contributor", en: "Core contributor" },
+    role: { vi: "Business Analyst · Delivery contributor", en: "Business Analyst · Delivery contributor" },
     summary: {
       vi: "Website tuyển sinh & nội dung công khai, tách riêng khỏi nền tảng vận hành nội bộ.",
       en: "A public admissions and content website, split out from the internal operations platform.",
     },
     problem: {
-      vi: "Website tuyển sinh cần tách khỏi hệ thống vận hành nội bộ, đồng thời xử lý nợ kỹ thuật phát sinh khi migrate nội dung từ WordPress sang nền tảng mới.",
-      en: "The admissions site needed to be separated from the internal operations system, while resolving technical debt from migrating content off WordPress onto the new platform.",
+      vi: "Website tuyển sinh cần tách khỏi hệ thống vận hành nội bộ, đồng thời xử lý nợ kỹ thuật phát sinh khi migrate nội dung từ CMS cũ sang nền tảng mới.",
+      en: "The admissions site needed to be separated from the internal operations system while resolving technical debt from migrating content off a legacy CMS onto the new platform.",
     },
     myRole: {
-      vi: "Đóng góp cốt lõi (core contributor): phân tích và triển khai các luồng nội dung, redirect và checkout; chủ trì điều phối một số đợt release.",
-      en: "Core contributor: analyzed and implemented content, redirect and checkout flows; led coordination of several release cycles.",
+      vi: "Phân tích và triển khai các luồng nội dung, redirect và checkout; hỗ trợ điều phối một số đợt release.",
+      en: "Analyzed and implemented content, redirect, and checkout flows; supported coordination for several release cycles.",
     },
     whatIDid: [
-      { vi: "Redirect/proxy pipeline: chuẩn hoá redirect WordPress → edu.vn, fix loopback fallback, dọn dẹp legacy redirect map", en: "Redirect/proxy pipeline: standardized WordPress → edu.vn redirects, fixed loopback fallback, cleaned up the legacy redirect map" },
+      { vi: "Redirect/proxy pipeline: chuẩn hoá redirect từ CMS cũ, fix loopback fallback, dọn dẹp legacy redirect map", en: "Redirect/proxy pipeline: standardized redirects from the legacy CMS, fixed loopback fallback, cleaned up the legacy redirect map" },
       { vi: "CMS-driven content: page-builder cho Landing Page, Form Builder, render nội dung trực tiếp từ CMS Product", en: "CMS-driven content: Landing Page builder, Form Builder, rendering content directly from the CMS Product model" },
       { vi: "E-commerce: luồng chọn hình thức học Hybrid (Online/Offline) tại checkout", en: "E-commerce: hybrid (online/offline) study-mode selection at checkout" },
       { vi: "Bảo mật & hiệu năng: vá CVE (nanoid, sharp), đồng bộ ISR cache revalidate tag", en: "Security & performance: patched CVEs (nanoid, sharp), synchronized ISR cache revalidate tags" },
@@ -213,8 +213,8 @@ export const projects = [
   },
   {
     slug: null,
-    kicker: { vi: "Dự án doanh nghiệp · ERP", en: "Enterprise project · ERP" },
-    name: { vi: "Xây dựng hệ thống ERP cho doanh nghiệp thời trang", en: "ERP system for a fashion retail company" },
+    kicker: { vi: "Dự án ERP · Bán lẻ", en: "ERP project · Retail" },
+    name: { vi: "Hệ thống ERP cho doanh nghiệp thời trang", en: "ERP system for a fashion retail business" },
     company: { vi: "Thời trang · Bán lẻ", en: "Fashion retail" },
     time: { vi: "01/2025 – 06/2025", en: "Jan 2025 – Jun 2025" },
     role: { vi: "Business Analyst, Data Analyst", en: "Business Analyst, Data Analyst" },
@@ -245,9 +245,9 @@ export const projects = [
   },
   {
     slug: null,
-    kicker: { vi: "Dự án doanh nghiệp · Tài chính", en: "Enterprise project · Finance" },
-    name: { vi: "Hệ thống quản trị và phân tích tài chính cho một tập đoàn đa ngành", en: "Financial management & analytics system for a multi-industry group" },
-    company: { vi: "Tập đoàn đa ngành", en: "Multi-industry group" },
+    kicker: { vi: "Dự án Data & BI · Tài chính", en: "Data & BI project · Finance" },
+    name: { vi: "Hệ thống quản trị và phân tích tài chính đa đơn vị", en: "Multi-entity financial management & analytics system" },
+    company: { vi: "Tài chính · Đa đơn vị", en: "Finance · Multi-entity" },
     time: { vi: "09/2024 – 01/2025", en: "Sep 2024 – Jan 2025" },
     role: { vi: "Business Analyst, Data Analyst", en: "Business Analyst, Data Analyst" },
     summary: {
@@ -285,15 +285,15 @@ export const otherWork = [
       vi: "Phân tích & prototype luồng xác nhận lịch, đổi/hủy lịch, xử lý xung đột cho 3 vai trò: Coordinator, Giảng viên, Trợ giảng.",
       en: "Analysis and prototype for schedule confirmation, rescheduling/cancellation and conflict handling across three roles: coordinator, trainer, teaching assistant.",
     },
-    href: "https://github.com/DatapotAnalytics/datapot-ba-test-demo",
-    cta: { vi: "Xem repo", en: "View repo" },
+    href: null,
+    cta: { vi: "Case study nội bộ", en: "Internal case study" },
   },
   {
     kicker: { vi: "Dự án cá nhân · Data Analyst", en: "Personal project · Data Analyst" },
     name: { vi: "Phân tích dữ liệu chứng khoán", en: "Stock data analysis" },
     desc: {
-      vi: "Thu thập dữ liệu giá cổ phiếu từ các API mở (SSI, TCBS, VNDIRECT), làm sạch bằng Python (pandas) và trực quan hóa bằng Power BI để đánh giá định kỳ (giá trị hợp lý, tăng trưởng, P/E...), hỗ trợ quyết định mua/bán cho danh mục cá nhân.",
-      en: "Collected stock price data from public APIs (SSI, TCBS, VNDIRECT), cleaned it with Python (pandas), and visualized it in Power BI for periodic evaluation (fair value, growth, P/E...) to support personal-portfolio buy/sell decisions.",
+      vi: "Thu thập dữ liệu giá cổ phiếu từ các API mở, làm sạch bằng Python (pandas) và trực quan hóa bằng Power BI để đánh giá định kỳ (giá trị hợp lý, tăng trưởng, P/E...), hỗ trợ quyết định mua/bán cho danh mục cá nhân.",
+      en: "Collected stock price data from public APIs, cleaned it with Python (pandas), and visualized it in Power BI for periodic evaluation (fair value, growth, P/E...) to support personal-portfolio buy/sell decisions.",
     },
     href: null,
     cta: { vi: "01/2024 – 07/2024", en: "Jan 2024 – Jul 2024" },
@@ -301,8 +301,8 @@ export const otherWork = [
 ];
 
 export const education = {
-  university: { vi: "Đại học Bách khoa Hà Nội", en: "Hanoi University of Science and Technology" },
-  major: { vi: "Hệ thống thông tin quản lý — Khoa Toán Tin", en: "Management Information Systems — School of Applied Mathematics & Informatics" },
+  university: { vi: "Trường đại học kỹ thuật tại Hà Nội", en: "Technical university in Hanoi" },
+  major: { vi: "Hệ thống thông tin quản lý", en: "Management Information Systems" },
   time: { vi: "09/2021 – 07/2025", en: "Sep 2021 – Jul 2025" },
   gpa: { vi: "3.66/4.0", en: "3.66/4.0" },
   coursework: [
@@ -315,14 +315,14 @@ export const education = {
   ],
   highlights: [
     {
-      title: { vi: "Giấy khen của Giám đốc Đại học", en: "Merit certificate from the University Director" },
+      title: { vi: "Giấy khen cấp trường", en: "University-level merit certificate" },
       desc: {
         vi: "Cho sinh viên có nhiều đóng góp tích cực — năm học 2021–2022 và 2022–2023.",
         en: "Awarded for active positive contributions — academic years 2021–2022 and 2022–2023.",
       },
     },
     {
-      title: { vi: "Danh hiệu Sinh viên 5 tốt cấp Đại học", en: "\"5 Good Student\" university-level title" },
+      title: { vi: "Danh hiệu sinh viên cấp trường", en: "University-level student recognition" },
       desc: { vi: "Năm học 2022–2023.", en: "Academic year 2022–2023." },
     },
   ],
@@ -331,21 +331,21 @@ export const education = {
 /** University & community activities. */
 export const activities = [
   {
-    org: { vi: "Tổ Hỗ trợ triển khai Hệ thống iCTSV", en: "iCTSV System Rollout Support Team" },
+    org: { vi: "Đội hỗ trợ triển khai hệ thống sinh viên", en: "Student-system rollout support team" },
     category: { vi: "Lãnh đạo", en: "Leadership" },
     role: { vi: "Trưởng mảng Truyền thông", en: "Head of Communications" },
     time: { vi: "2021 – 2023", en: "2021 – 2023" },
     description: {
-      vi: "Tham gia đội ngũ hỗ trợ triển khai hệ thống iCTSV tại trường, phụ trách mảng truyền thông trong suốt quá trình triển khai.",
-      en: "Part of the team supporting the university's iCTSV system rollout, responsible for the communications track throughout the rollout.",
+      vi: "Tham gia đội ngũ hỗ trợ triển khai hệ thống sinh viên, phụ trách mảng truyền thông trong suốt quá trình triển khai.",
+      en: "Supported a student-system rollout team and was responsible for the communications workstream throughout the rollout.",
     },
     contribution: {
-      vi: "Xây dựng kế hoạch truyền thông, viết bài và quản lý fanpage iCTSV (hơn 50.000 người theo dõi); hỗ trợ các sự kiện, hoạt động của Ban Công tác Sinh viên.",
-      en: "Built the communications plan, wrote content, and managed the iCTSV fanpage (50,000+ followers); supported events and activities run by the Student Affairs Office.",
+      vi: "Xây dựng kế hoạch truyền thông, viết bài và quản lý fanpage hệ thống sinh viên; hỗ trợ các sự kiện và hoạt động dành cho sinh viên.",
+      en: "Built the communications plan, wrote content, and managed the student-system fanpage; supported student-facing events and activities.",
     },
     result: {
-      vi: "Duy trì và phát triển fanpage iCTSV với hơn 50.000 người theo dõi.",
-      en: "Grew and maintained the iCTSV fanpage to over 50,000 followers.",
+      vi: "Duy trì và phát triển kênh truyền thông cho hệ thống sinh viên.",
+      en: "Maintained and developed the communications channel for the student system.",
     },
   },
 ];
@@ -359,22 +359,22 @@ export const activitiesNote = {
 export const achievements = [
   {
     type: { vi: "Chứng chỉ", en: "Certification" },
-    name: "Google Data Analytics Certificate",
-    org: "Google",
+    name: "Professional Data Analytics Certificate",
+    org: { vi: "Chứng chỉ chuyên môn", en: "Professional certification" },
     date: { vi: "2024", en: "2024" },
-    url: null, // add the Coursera/credential URL here once available
+    url: null,
   },
   {
     type: { vi: "Cuộc thi", en: "Competition" },
-    name: { vi: "Top 5 khu vực miền Bắc — GDGoC Hackathon Vietnam 2025", en: "Top 5, Northern Region — GDGoC Hackathon Vietnam 2025" },
-    org: "Google Developer Groups on Campus (GDGoC)",
+    name: { vi: "Top 5 khu vực miền Bắc — Hackathon 2025", en: "Top 5, Northern Region — Hackathon 2025" },
+    org: { vi: "Cuộc thi công nghệ", en: "Technology competition" },
     date: { vi: "2025", en: "2025" },
     url: null,
   },
   {
     type: { vi: "Cuộc thi", en: "Competition" },
-    name: { vi: "Giải \"Giải pháp công nghệ triển vọng\" — SheCodes Hackathon 2023", en: "\"Promising Tech Solution\" Award — SheCodes Hackathon 2023" },
-    org: "SheCodes",
+    name: { vi: "Giải \"Giải pháp công nghệ triển vọng\" — Hackathon 2023", en: "\"Promising Tech Solution\" Award — Hackathon 2023" },
+    org: { vi: "Cuộc thi công nghệ", en: "Technology competition" },
     date: { vi: "2023", en: "2023" },
     url: null,
   },
@@ -389,8 +389,8 @@ export const articles = [
       vi: "Biên soạn ví dụ SQL thực hành cho analyst: xử lý NULL, non-equi join, self-join.",
       en: "A collection of hands-on SQL examples for analysts: handling NULLs, non-equi joins, self-joins.",
     },
-    href: "https://github.com/DatapotAnalytics/SQL-for-data-analytics",
-    cta: { vi: "Xem repo", en: "View repo" },
+    href: null,
+    cta: { vi: "Tài liệu tự học", en: "Self-study material" },
     thumbLabel: "SQL",
   },
   {
@@ -400,8 +400,8 @@ export const articles = [
       vi: "Demo phân tích ngành ngân hàng trên kiến trúc Direct Lake / PBIP, xây bằng AI agent theo hướng reviewable code.",
       en: "A banking-sector analytics demo on Direct Lake / PBIP architecture, built with an AI agent following a reviewable-code approach.",
     },
-    href: "https://github.com/DatapotAnalytics/datapot-fabric-agent-demo",
-    cta: { vi: "Xem repo", en: "View repo" },
+    href: null,
+    cta: { vi: "Demo nghiên cứu", en: "Research demo" },
     thumbLabel: "Power BI",
   },
 ];

@@ -50,17 +50,11 @@ function renderHeroSocials(lang) {
   const container = el("hero-socials");
   if (!container) return;
   const items = [];
-  items.push(
-    profile.linkedin
-      ? `<a class="social-link" href="${profile.linkedin}" target="_blank" rel="noopener">LinkedIn</a>`
-      : `<span class="social-link" aria-disabled="true">LinkedIn — ${lang === "en" ? "[Update link]" : "[Cập nhật liên kết]"}</span>`
-  );
+  if (profile.linkedin) {
+    items.push(`<a class="social-link" href="${profile.linkedin}" target="_blank" rel="noopener">LinkedIn</a>`);
+  }
   items.push(`<a class="social-link" href="${profile.github}" target="_blank" rel="noopener">GitHub</a>`);
-  items.push(
-    profile.email
-      ? `<a class="social-link" href="mailto:${profile.email}">Email</a>`
-      : `<span class="social-link" aria-disabled="true">Email — ${lang === "en" ? "[Update address]" : "[Cập nhật địa chỉ]"}</span>`
-  );
+  if (profile.email) items.push(`<a class="social-link" href="mailto:${profile.email}">Email</a>`);
   container.innerHTML = items.join("");
 
   const ctaSecondary = el("hero-cta-secondary");
@@ -376,16 +370,10 @@ export function renderContactLinks(lang) {
   const container = el("closing-socials");
   if (!container) return;
   const items = [];
-  items.push(
-    profile.linkedin
-      ? `<a class="social-link" href="${profile.linkedin}" target="_blank" rel="noopener">LinkedIn</a>`
-      : `<span class="social-link" aria-disabled="true">LinkedIn — ${lang === "en" ? "[Update link]" : "[Cập nhật liên kết]"}</span>`
-  );
+  if (profile.linkedin) {
+    items.push(`<a class="social-link" href="${profile.linkedin}" target="_blank" rel="noopener">LinkedIn</a>`);
+  }
   items.push(`<a class="social-link" href="${profile.github}" target="_blank" rel="noopener">GitHub</a>`);
-  items.push(
-    profile.email
-      ? `<a class="social-link" href="mailto:${profile.email}">${profile.email}</a>`
-      : `<span class="social-link" aria-disabled="true">Email — ${lang === "en" ? "[Update address]" : "[Cập nhật địa chỉ]"}</span>`
-  );
+  if (profile.email) items.push(`<a class="social-link" href="mailto:${profile.email}">${profile.email}</a>`);
   container.innerHTML = items.join("");
 }
