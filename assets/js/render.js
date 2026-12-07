@@ -163,7 +163,7 @@ function caseStudyMarkup(p, lang, { teaser = false } = {}) {
             <p>${t(p.myRole, lang)}</p>
           </div>
           <div class="case-study-block">
-            <h4>${lang === "en" ? "What I did" : "Những gì mình đã làm"}</h4>
+            <h4>${p.whatLabel ? t(p.whatLabel, lang) : lang === "en" ? "What I did" : "Những gì mình đã làm"}</h4>
             <ul>${p.whatIDid.map((w) => `<li>${t(w, lang)}</li>`).join("")}</ul>
           </div>
           <div class="case-study-block">
