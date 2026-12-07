@@ -47,22 +47,23 @@ CV = {
             "activities": "Hoạt động",
         },
         "summary": (
-            "Business Analyst tại Datapot, làm chủ nền tảng vận hành của trung tâm đào tạo: khảo sát quy trình, "
-            "viết yêu cầu, trực tiếp triển khai tính năng cùng kỹ sư và theo tới UAT, release. Nền tảng mình phụ trách "
-            "đã thay hệ thống Power Apps cũ của trung tâm. Nền tảng học vấn về Hệ thống thông tin quản lý và phân tích dữ liệu."
+            "Business Analyst làm chủ nền tảng vận hành của Datapot: khảo sát quy trình, viết yêu cầu, chuẩn bị phương án "
+            "để lãnh đạo quyết định, điều phối AI agent triển khai và tự kiểm tra bằng UAT theo vai trò trước mỗi đợt release. "
+            "Nền tảng mình phụ trách đã thay hệ thống Power Apps cũ của trung tâm."
         ),
         "experience": [
             {
                 "head": "Datapot — Business Analyst · Product owner nền tảng vận hành",
                 "time": "02/2026 – hiện tại",
                 "bullets": [
-                    "Làm chủ phạm vi nền tảng vận hành mới thay cho hệ thống Power Apps: lớp học, cổng giảng viên và học viên, CRM, đơn hàng – tài chính, quản trị nội dung.",
+                    "Làm chủ phạm vi nền tảng vận hành mới thay cho Power Apps (lớp học, cổng giảng viên và học viên, CRM, đơn hàng – tài chính); phối hợp tech lead, QA, dev theo từng giai đoạn.",
+                    "Triển khai bằng cách điều phối AI agent, kiểm soát qua tiêu chí nghiệm thu viết trước, test tự động và rà soát chéo, UAT theo vai trò, đối chiếu với bản đang chạy.",
                     "Điểm danh lớp online phải ghi tay — đặc tả và triển khai đồng bộ điểm danh từ Microsoft Teams; gom điểm danh và bài tập về một lưới học viên × buổi để giảng viên chỉ cần xác nhận.",
                     "Học viên phải hỏi điều phối để biết tiến độ — Learner Portal: lịch học, điểm danh, bài tập và điều kiện Đạt.",
                     "Một người có nhiều hồ sơ làm lệch dữ liệu — rà soát mọi nơi dùng hồ sơ người và đưa ra luồng gộp hồ sơ an toàn.",
                     "Quyền trên giao diện lệch với quy tắc nghiệp vụ — UAT theo từng vai trò (kinh doanh, marketing, điều phối, kế toán, giảng viên), theo từng điểm lệch tới khi sửa xong.",
                     "Website tuyển sinh (từ 06/2026): tách khỏi hệ thống nội bộ, chuẩn hoá chuyển hướng từ CMS cũ, để đội nội dung tự dựng landing page và form.",
-                    "Chủ trì các đợt release lên production và theo dõi phản hồi sau đó.",
+                    "Chuẩn bị phương án và đánh đổi để lãnh đạo chốt các quy tắc nghiệp vụ; chủ trì các đợt release lên production.",
                 ],
             },
             {
@@ -104,7 +105,7 @@ CV = {
             ("Phân tích nghiệp vụ", "khảo sát, BRD/FRD, use case, sơ đồ quy trình, tiêu chí nghiệm thu, UAT theo vai trò"),
             ("Sản phẩm & vận hành", "ưu tiên backlog, chốt phạm vi release, phân quyền theo vai trò (RBAC), quy trình vận hành đào tạo"),
             ("Dữ liệu", "SQL, Power BI / Microsoft Fabric, Python (pandas), ETL và đối soát dữ liệu"),
-            ("Kỹ thuật", "Next.js / TypeScript, PostgreSQL, Microsoft Graph & Teams, Power Apps, Git / GitHub"),
+            ("Kỹ thuật", "điều phối AI agent, đọc hiểu Next.js / TypeScript, PostgreSQL, Microsoft Graph & Teams, Power Apps, Git / GitHub"),
         ],
         "awards": [
             "Google Data Analytics Certificate — Google (2024)",
@@ -129,23 +130,23 @@ CV = {
             "activities": "Activities",
         },
         "summary": (
-            "Business Analyst at Datapot who owns the training center's operations platform: surveying processes, "
-            "writing requirements, implementing features alongside engineers, and following them through UAT and release. "
-            "The platform I own replaced the center's former Power Apps system. Background in Management Information "
-            "Systems and data analysis."
+            "Business Analyst who owns Datapot's operations platform: surveying processes, writing requirements, preparing "
+            "options for leadership decisions, directing AI agents that implement the work, and verifying it myself with "
+            "role-based UAT before each release. The platform I own replaced the center's former Power Apps system."
         ),
         "experience": [
             {
                 "head": "Datapot — Business Analyst · Product owner, operations platform",
                 "time": "Feb 2026 – present",
                 "bullets": [
-                    "Own the scope of the new operations platform that replaced Power Apps: classes, trainer and learner portals, CRM, orders and finance, content.",
+                    "Own the scope of the new operations platform that replaced Power Apps (classes, trainer and learner portals, CRM, orders and finance); work with a tech lead, QA, and developers by stage.",
+                    "Deliver by directing AI agents, controlled through acceptance criteria written first, automated tests and cross-review, role-based UAT, and comparison with production.",
                     "Online-class attendance was recorded by hand — specified and implemented attendance sync from Microsoft Teams, with one learner × session grid that trainers only confirm.",
                     "Learners had to ask coordinators about progress — Learner Portal: schedule, attendance, assignments, and the pass rule.",
                     "One person with several profiles corrupted data — audited every place a person profile is used and delivered a safe profile-merge flow.",
                     "On-screen permissions drifted from business rules — role-by-role UAT (sales, marketing, coordination, accounting, trainers), following each gap to a fix.",
                     "Admissions website (since Jun 2026): separated it from the internal system, standardized legacy-CMS redirects, and let the content team build landing pages and forms.",
-                    "Lead production releases and follow up on feedback afterwards.",
+                    "Prepare options and trade-offs for leadership to settle business rules; lead production releases.",
                 ],
             },
             {
@@ -187,7 +188,7 @@ CV = {
             ("Business analysis", "discovery, BRD/FRD, use cases, process diagrams, acceptance criteria, role-based UAT"),
             ("Product & operations", "backlog priorities, release scope, role-based permissions (RBAC), training operations"),
             ("Data", "SQL, Power BI / Microsoft Fabric, Python (pandas), ETL and data reconciliation"),
-            ("Technical", "Next.js / TypeScript, PostgreSQL, Microsoft Graph & Teams, Power Apps, Git / GitHub"),
+            ("Technical", "directing AI agents, working knowledge of Next.js / TypeScript, PostgreSQL, Microsoft Graph & Teams, Power Apps, Git / GitHub"),
         ],
         "awards": [
             "Google Data Analytics Certificate — Google (2024)",

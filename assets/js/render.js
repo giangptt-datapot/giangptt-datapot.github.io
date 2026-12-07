@@ -100,6 +100,7 @@ export function renderExpertise(lang) {
       <h3>${t(card.title, lang)}</h3>
       ${card.desc ? `<p>${t(card.desc, lang)}</p>` : ""}
       <ul>${card.items.map((i) => `<li>${t(i, lang)}</li>`).join("")}</ul>
+      ${card.evidence ? `<p class="expertise-evidence">${t(card.evidence, lang)}</p>` : ""}
     </div>`
     )
     .join("");

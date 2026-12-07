@@ -47,8 +47,8 @@ export const journey = [
     time: { vi: "02/2026 – hiện tại", en: "Feb 2026 – present" },
     title: { vi: "Business Analyst · Product owner nền tảng vận hành · Datapot", en: "Business Analyst · Product owner, operations platform · Datapot" },
     desc: {
-      vi: "Làm chủ phạm vi nền tảng vận hành mới thay cho hệ thống Power Apps: từ yêu cầu, thiết kế quy trình, trực tiếp triển khai tính năng đến UAT, release và phản hồi sau production. Từ 06/2026 phụ trách thêm website tuyển sinh.",
-      en: "Own the scope of the new operations platform that replaced the Power Apps system: requirements, process design, hands-on feature implementation, UAT, release, and production feedback. Since Jun 2026 also responsible for the admissions website.",
+      vi: "Làm chủ phạm vi nền tảng vận hành mới thay cho hệ thống Power Apps: từ yêu cầu, thiết kế quy trình, điều phối AI agent triển khai đến UAT, release và phản hồi sau production. Từ 06/2026 phụ trách thêm website tuyển sinh.",
+      en: "Own the scope of the new operations platform that replaced the Power Apps system: requirements, process design, delivery with AI agents, UAT, release, and production feedback. Since Jun 2026 also responsible for the admissions website.",
     },
   },
 ];
@@ -57,56 +57,71 @@ export const expertise = [
   {
     title: { vi: "Business Analysis", en: "Business Analysis" },
     desc: {
-      vi: "Làm rõ những vấn đề nghiệp vụ còn mơ hồ, chuyển hoá thành scope, flow và acceptance criteria mà một đội ngũ có thể triển khai được ngay.",
-      en: "Turning ambiguous business problems into scope, flows and acceptance criteria a team can actually build against.",
+      vi: "Làm rõ những vấn đề nghiệp vụ còn mơ hồ, chuyển thành phạm vi, luồng xử lý và tiêu chí nghiệm thu mà một đội có thể triển khai ngay.",
+      en: "Turning ambiguous business problems into scope, flows, and acceptance criteria a team can build against right away.",
     },
     items: [
-      { vi: "Phân tích yêu cầu nghiệp vụ (BRD/FRD, use-case, flow mapping)", en: "Business requirements analysis (BRD/FRD, use cases, flow mapping)" },
-      { vi: "Audit hệ thống & schema dữ liệu", en: "System and data-schema audits" },
-      { vi: "Thiết kế quy trình vận hành", en: "Operating-process design" },
-      { vi: "QA / UAT & kiểm thử E2E", en: "QA / UAT & end-to-end testing" },
-      { vi: "Làm việc với nhiều vai trò liên quan (coordinator, giảng viên, trợ giảng...)", en: "Cross-role stakeholder collaboration (coordinators, trainers, teaching assistants...)" },
+      { vi: "Khảo sát: phỏng vấn, quan sát lúc làm việc, đọc dữ liệu và hệ thống cũ, họp nhiều bộ phận", en: "Discovery: interviews, on-the-job observation, reading data and legacy systems, cross-team workshops" },
+      { vi: "Đặc tả yêu cầu (BRD/FRD, use case, sơ đồ quy trình)", en: "Requirements (BRD/FRD, use cases, process diagrams)" },
+      { vi: "Tiêu chí nghiệm thu theo vai trò và trạng thái", en: "Acceptance criteria by role and state" },
+      { vi: "UAT theo từng vai trò, kiểm thử end-to-end", en: "Role-by-role UAT and end-to-end testing" },
     ],
+    evidence: {
+      vi: "Đã dùng ở: nền tảng vận hành Datapot (cả giai đoạn Power Apps và nền tảng mới), đồ án ERP.",
+      en: "Used in: Datapot's operations platform (both the Power Apps period and the new platform), the ERP project.",
+    },
   },
   {
     title: { vi: "Product & Operations", en: "Product & Operations" },
     desc: {
-      vi: "Thiết kế và theo dõi các quy trình vận hành hằng ngày, kết nối nhu cầu thực tế của người vận hành với trải nghiệm sản phẩm.",
-      en: "Designing and following through on day-to-day operating processes, connecting real operator needs with the product experience.",
+      vi: "Làm chủ phạm vi một sản phẩm vận hành: nối nhu cầu thật của người vận hành với thứ tự ưu tiên, quyết định và release.",
+      en: "Owning the scope of an operations product: connecting real operator needs to priorities, decisions, and releases.",
     },
     items: [
-      { vi: "RBAC & phân quyền hệ thống", en: "RBAC & system permissions" },
-      { vi: "Tối ưu vận hành trung tâm đào tạo: lịch học, điểm danh, bài tập", en: "Training-center operations: scheduling, attendance, assignments" },
-      { vi: "Product ownership: ưu tiên backlog, chốt phạm vi và chủ trì các đợt release", en: "Product ownership: backlog priorities, release scope, and leading releases" },
-      { vi: "Trải nghiệm người dùng Trainer/Learner Portal", en: "Trainer/Learner Portal user experience" },
+      { vi: "Ưu tiên backlog, chốt phạm vi và chủ trì các đợt release", en: "Backlog priorities, release scope, and leading releases" },
+      { vi: "Chuẩn bị phương án và đánh đổi để lãnh đạo ra quyết định", en: "Preparing options and trade-offs for leadership decisions" },
+      { vi: "Phân quyền theo vai trò (RBAC)", en: "Role-based permissions (RBAC)" },
+      { vi: "Quy trình vận hành đào tạo: lịch học, điểm danh, bài tập, chứng nhận", en: "Training operations: scheduling, attendance, assignments, certificates" },
     ],
+    evidence: {
+      vi: "Đã dùng ở: nền tảng vận hành và website tuyển sinh Datapot.",
+      en: "Used in: Datapot's operations platform and admissions website.",
+    },
   },
   {
     title: { vi: "Data & BI", en: "Data & BI" },
     desc: {
-      vi: "Dùng dữ liệu để kiểm tra chất lượng, phát hiện điểm nghẽn vận hành và hỗ trợ ra quyết định — không chỉ dừng ở việc dựng báo cáo.",
-      en: "Using data to check quality, surface operational bottlenecks and support decisions — not just building reports.",
+      vi: "Dùng dữ liệu để kiểm tra chất lượng, tìm điểm nghẽn vận hành và hỗ trợ quyết định — không dừng ở việc dựng báo cáo.",
+      en: "Using data to check quality, surface operational bottlenecks, and support decisions — not just building reports.",
     },
     items: [
       { vi: "SQL cho phân tích dữ liệu", en: "SQL for data analysis" },
       { vi: "Power BI / Microsoft Fabric (Direct Lake, PBIP)", en: "Power BI / Microsoft Fabric (Direct Lake, PBIP)" },
       { vi: "Python (pandas) để làm sạch & xử lý dữ liệu", en: "Python (pandas) for data cleaning & processing" },
       { vi: "Đối soát và kiểm tra chất lượng dữ liệu khi chuyển đổi hệ thống", en: "Data reconciliation and quality checks during system migration" },
-      { vi: "Ra quyết định dựa trên dữ liệu", en: "Data-driven decision making" },
     ],
+    evidence: {
+      vi: "Đã dùng ở: đồ án phân tích tài chính cho tập đoàn X, đồ án ERP, dự án phân tích dữ liệu chứng khoán.",
+      en: "Used in: the financial analytics project for Group X, the ERP project, the stock data analysis project.",
+    },
   },
   {
-    title: { vi: "Technical Collaboration", en: "Technical Collaboration" },
+    title: { vi: "Triển khai bằng AI agent", en: "Delivery with AI agents" },
     desc: {
-      vi: "Làm việc trực tiếp trong codebase cùng kỹ sư để rút ngắn khoảng cách giữa yêu cầu nghiệp vụ và tính năng chạy thật trên production.",
-      en: "Working directly in the codebase alongside engineers to shorten the distance between a business requirement and a feature actually running in production.",
+      vi: "Đưa yêu cầu lên production bằng cách điều phối AI agent viết code, với nhiều lớp kiểm soát để kết quả đúng với nghiệp vụ.",
+      en: "Taking requirements to production by directing AI agents that write the code, with layered checks so the result matches the business rules.",
     },
     items: [
-      { vi: "Next.js / TypeScript, PostgreSQL / Drizzle ORM", en: "Next.js / TypeScript, PostgreSQL / Drizzle ORM" },
-      { vi: "Microsoft Graph & Teams API (điểm danh tự động)", en: "Microsoft Graph & Teams API (automated attendance)" },
-      { vi: "Git / GitHub — quản lý issue, review PR, điều phối release", en: "Git / GitHub — issue management, PR review, release coordination" },
-      { vi: "Làm việc trực tiếp trên codebase thật cùng kỹ sư; AI-assisted development", en: "Working directly in the codebase alongside engineers; AI-assisted development" },
+      { vi: "Viết đặc tả và tiêu chí nghiệm thu trước khi giao việc", en: "Specs and acceptance criteria written before work is assigned" },
+      { vi: "Test tự động và rà soát chéo cho mỗi thay đổi", en: "Automated tests and cross-review for every change" },
+      { vi: "UAT theo vai trò trên môi trường thử", en: "Role-based UAT on a test environment" },
+      { vi: "Đối chiếu bản mới với bản đang chạy trước mỗi đợt release", en: "Comparing the new build against production before each release" },
+      { vi: "Đọc hiểu Next.js / TypeScript, PostgreSQL, Microsoft Graph; Git / GitHub", en: "Working knowledge of Next.js / TypeScript, PostgreSQL, Microsoft Graph; Git / GitHub" },
     ],
+    evidence: {
+      vi: "Đã dùng ở: nền tảng vận hành và website tuyển sinh Datapot (02/2026 – nay).",
+      en: "Used in: Datapot's operations platform and admissions website (Feb 2026 – now).",
+    },
   },
 ];
 
@@ -131,8 +146,8 @@ export const projects = [
       en: "Training operations ran on Power Apps plus spreadsheets and manual steps: attendance was recorded by hand, learner, class, and order data lived in separate places, and each team saw only part of the picture and had to reconcile with the others.",
     },
     myRole: {
-      vi: "Mình làm chủ phạm vi hệ thống: khảo sát và viết yêu cầu từ giai đoạn Power Apps, thiết kế quy trình và phân quyền cho nền tảng mới, trực tiếp triển khai tính năng cùng kỹ sư, chạy UAT theo vai trò và điều phối release.",
-      en: "I own the system's scope: surveying and writing requirements since the Power Apps period, designing processes and permissions for the new platform, implementing features alongside engineers, running role-based UAT, and coordinating releases.",
+      vi: "Mình làm chủ phạm vi hệ thống: khảo sát và viết yêu cầu từ giai đoạn Power Apps, thiết kế quy trình và phân quyền cho nền tảng mới, điều phối AI agent triển khai, chạy UAT theo vai trò và chủ trì release. Tech lead, QA và dev tham gia theo từng giai đoạn; quyết định về chính sách do lãnh đạo chốt trên phương án mình chuẩn bị.",
+      en: "I own the system's scope: surveying and writing requirements since the Power Apps period, designing processes and permissions for the new platform, directing AI agents that implement the work, running role-based UAT, and leading releases. A tech lead, QA, and developers join at different stages; policy decisions are made by leadership on the options I prepare.",
     },
     whatIDid: [
       { vi: "Điểm danh lớp online phải ghi tay → đặc tả và triển khai đồng bộ điểm danh từ buổi họp Microsoft Teams; gom điểm danh và bài tập về một lưới học viên × buổi để giảng viên chỉ cần xác nhận.", en: "Online-class attendance was recorded by hand → specified and implemented attendance sync from Microsoft Teams meetings; brought attendance and assignments into one learner × session grid that trainers only need to confirm." },
@@ -165,8 +180,8 @@ export const projects = [
       en: "The admissions website ran on a legacy CMS tied to the internal system: the content team depended on engineers for landing pages, old links risked breaking in the move, and learners could not choose a study mode at checkout.",
     },
     myRole: {
-      vi: "Phân tích phạm vi chuyển đổi, viết yêu cầu cho các luồng nội dung, chuyển hướng link và thanh toán; trực tiếp triển khai một phần và chủ trì các đợt release.",
-      en: "Analyzed the migration scope, wrote requirements for the content, redirect, and checkout flows; implemented part of the work and led the releases.",
+      vi: "Phân tích phạm vi chuyển đổi, viết yêu cầu cho các luồng nội dung, chuyển hướng link và thanh toán; điều phối AI agent triển khai và chủ trì các đợt release.",
+      en: "Analyzed the migration scope, wrote requirements for the content, redirect, and checkout flows; delivered the work with AI agents and led the releases.",
     },
     whatIDid: [
       { vi: "Link cũ có nguy cơ hỏng → chuẩn hoá toàn bộ chuyển hướng từ CMS cũ để người dùng và công cụ tìm kiếm vẫn tới đúng trang.", en: "Old links risked breaking → standardized every redirect from the legacy CMS so users and search engines still land on the right page." },
@@ -378,8 +393,6 @@ export const navLinks = [
   { key: "about", href: "/about.html", vi: "Giới thiệu", en: "About" },
   { key: "expertise", href: "/expertise.html", vi: "Chuyên môn", en: "Expertise" },
   { key: "projects", href: "/projects.html", vi: "Dự án", en: "Projects" },
-  { key: "education", href: "/education.html", vi: "Học tập", en: "Education" },
-  { key: "activities", href: "/activities.html", vi: "Hoạt động", en: "Activities" },
-  { key: "achievements", href: "/achievements.html", vi: "Thành tích", en: "Achievements" },
+  { key: "background", href: "/background.html", vi: "Nền tảng", en: "Background" },
   { key: "contact", href: "/contact.html", vi: "Liên hệ", en: "Contact" },
 ];
