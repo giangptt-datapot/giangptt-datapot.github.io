@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Website tuyển sinh & quản trị nội dung (Next.js 16) — Case Study | Phạm Thị Thùy Giang</title>
-<meta name="description" content="Case study: migration nội dung, CMS, redirect pipeline và checkout cho một website tuyển sinh trong ngành EdTech. Business Analyst: Phạm Thị Thùy Giang.">
+<title>Website tuyển sinh &amp; quản trị nội dung — Case Study | Phạm Thị Thùy Giang</title>
+<meta name="description" content="Case study: website tuyển sinh của Datapot, tách khỏi hệ thống vận hành và chuyển từ CMS cũ. Business Analyst: Phạm Thị Thùy Giang.">
 <link rel="canonical" href="https://giangptt-datapot.github.io/projects/datapot-website-cms.html">
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%234b6650'/%3E%3Ctext x='50' y='66' font-size='42' font-family='Georgia, serif' fill='%23faf7f0' text-anchor='middle'%3ETG%3C/text%3E%3C/svg%3E">
@@ -40,111 +40,71 @@
   <section class="detail-hero">
     <div class="container">
       <a class="detail-back" href="/projects.html" data-vi="← Quay lại tất cả dự án" data-en="← Back to all projects">← Quay lại tất cả dự án</a>
-      <p class="eyebrow" data-vi="Website công khai · EdTech" data-en="Public website · EdTech">Website công khai · EdTech</p>
-      <h1 data-vi="Nền tảng website tuyển sinh & quản trị nội dung (Next.js 16)" data-en="Admissions & content website platform (Next.js 16)">Nền tảng website tuyển sinh &amp; quản trị nội dung (Next.js 16)</h1>
+      <p class="eyebrow" data-vi="Website công khai · Datapot" data-en="Public website · Datapot">Website công khai · Datapot</p>
+      <h1 data-vi="Website tuyển sinh &amp; quản trị nội dung" data-en="Admissions website &amp; content management">Website tuyển sinh &amp; quản trị nội dung</h1>
       <div class="detail-meta">
-        <span data-vi="Vai trò: Business Analyst · Delivery contributor" data-en="Role: Business Analyst · Delivery contributor">Vai trò: Business Analyst · Delivery contributor</span>
-        <span data-vi="Thời gian: 06/2026 – 08/2026" data-en="Timeline: Jun 2026 – Aug 2026">Thời gian: 06/2026 – 08/2026</span>
+        <span data-vi="Vai trò: Business Analyst · Triển khai · Release" data-en="Role: Business Analyst · Implementation · Release">Vai trò: Business Analyst · Triển khai · Release</span>
+        <span data-vi="Thời gian: 06/2026 – hiện tại" data-en="Timeline: Jun 2026 – present">Thời gian: 06/2026 – hiện tại</span>
       </div>
-      <p class="detail-summary" data-vi="Website tuyển sinh & nội dung công khai, tách riêng khỏi nền tảng vận hành nội bộ." data-en="A public admissions and content website, split out from the internal operations platform.">
-        Website tuyển sinh &amp; nội dung công khai, tách riêng khỏi nền tảng vận hành nội bộ.
-      </p>
+      <p class="detail-summary" data-vi="Website tuyển sinh và nội dung công khai của Datapot, tách khỏi hệ thống vận hành nội bộ và chuyển từ CMS cũ sang nền tảng mới." data-en="Datapot&#x27;s public admissions and content website, separated from the internal operations system and moved from a legacy CMS to a new platform.">Website tuyển sinh và nội dung công khai của Datapot, tách khỏi hệ thống vận hành nội bộ và chuyển từ CMS cũ sang nền tảng mới.</p>
     </div>
   </section>
 
   <section class="detail-section">
     <div class="container">
-      <h2 data-vi="Tổng quan" data-en="Overview">Tổng quan</h2>
-      <p data-vi="Đây là website tuyển sinh và nội dung công khai, xây trên Next.js 16, tách riêng khỏi nền tảng vận hành nội bộ. Tôi tham gia với vai trò Business Analyst và delivery contributor, tập trung vào pipeline redirect, nội dung CMS-driven và checkout." data-en="This is a public admissions and content website, built on Next.js 16 and separated from the internal operations platform. I contribute as a Business Analyst and delivery contributor, focusing on the redirect pipeline, CMS-driven content, and checkout.">
-        Đây là website tuyển sinh và nội dung công khai, xây trên Next.js 16, tách riêng khỏi nền tảng vận hành nội bộ. Tôi tham gia với vai trò Business Analyst và delivery contributor, tập trung vào pipeline redirect, nội dung CMS-driven và checkout.
-      </p>
+      <h2 data-vi="Bối cảnh" data-en="Context">Bối cảnh</h2>
+      <p data-vi="Website tuyển sinh của Datapot chạy trên một CMS cũ và gắn với hệ thống nội bộ. Đội nội dung phụ thuộc kỹ sư để ra landing page cho từng chiến dịch, link cũ có nguy cơ hỏng khi chuyển nền tảng, và học viên khóa Hybrid không chọn được hình thức học khi thanh toán." data-en="Datapot&#x27;s admissions website ran on a legacy CMS tied to the internal system. The content team depended on engineers for each campaign&#x27;s landing page, old links risked breaking in the move, and Hybrid-course learners could not choose a study mode at checkout.">Website tuyển sinh của Datapot chạy trên một CMS cũ và gắn với hệ thống nội bộ. Đội nội dung phụ thuộc kỹ sư để ra landing page cho từng chiến dịch, link cũ có nguy cơ hỏng khi chuyển nền tảng, và học viên khóa Hybrid không chọn được hình thức học khi thanh toán.</p>
     </div>
   </section>
 
   <section class="detail-section">
     <div class="container">
-      <h2 data-vi="Bối cảnh kinh doanh" data-en="Business context">Bối cảnh kinh doanh</h2>
-      <p data-vi="Website tuyển sinh trước đó chạy trên một CMS cũ và cần được migrate sang nền tảng mới, đồng thời tách khỏi hệ thống vận hành nội bộ để triển khai và mở rộng độc lập." data-en="The admissions site previously ran on a legacy CMS and needed to be migrated to the new platform, while being separated from the internal operations system so it could be deployed and scaled independently.">
-        Website tuyển sinh trước đó chạy trên một CMS cũ và cần được migrate sang nền tảng mới, đồng thời tách khỏi hệ thống vận hành nội bộ để triển khai và mở rộng độc lập.
-      </p>
+      <h2 data-vi="Vai trò của mình" data-en="My role">Vai trò của mình</h2>
+      <p data-vi="Mình phân tích phạm vi chuyển đổi, viết yêu cầu cho các luồng nội dung, chuyển hướng link và thanh toán; trực tiếp triển khai một phần và chủ trì các đợt release." data-en="I analyzed the migration scope and wrote requirements for the content, redirect, and checkout flows; implemented part of the work and led the releases.">Mình phân tích phạm vi chuyển đổi, viết yêu cầu cho các luồng nội dung, chuyển hướng link và thanh toán; trực tiếp triển khai một phần và chủ trì các đợt release.</p>
     </div>
   </section>
 
   <section class="detail-section">
     <div class="container">
-      <h2 data-vi="Bài toán" data-en="Problem">Bài toán</h2>
-      <p data-vi="Website tuyển sinh cần tách khỏi hệ thống vận hành nội bộ, đồng thời xử lý nợ kỹ thuật phát sinh khi migrate nội dung từ CMS cũ sang nền tảng mới — bao gồm redirect, SEO và nội dung CMS." data-en="The admissions site needed to be separated from the internal operations system while resolving technical debt from migrating content off a legacy CMS onto the new platform, including redirects, SEO, and CMS content.">
-        Website tuyển sinh cần tách khỏi hệ thống vận hành nội bộ, đồng thời xử lý nợ kỹ thuật phát sinh khi migrate nội dung từ CMS cũ sang nền tảng mới — bao gồm redirect, SEO và nội dung CMS.
-      </p>
-    </div>
-  </section>
-
-  <section class="detail-section">
-    <div class="container detail-two-col">
-      <div>
-        <h2 data-vi="Vai trò của mình" data-en="My role">Vai trò của mình</h2>
-        <p data-vi="Phân tích và triển khai các luồng nội dung, redirect và checkout; hỗ trợ điều phối một số đợt release." data-en="Analyzed and implemented content, redirect, and checkout flows; supported coordination for several release cycles.">
-          Phân tích và triển khai các luồng nội dung, redirect và checkout; hỗ trợ điều phối một số đợt release.
-        </p>
-      </div>
-      <div>
-        <h2 data-vi="Trách nhiệm chính" data-en="Responsibilities">Trách nhiệm chính</h2>
-        <ul>
-          <li data-vi="Redirect/proxy pipeline: chuẩn hoá redirect từ CMS cũ" data-en="Redirect/proxy pipeline: standardized redirects from the legacy CMS">Redirect/proxy pipeline: chuẩn hoá redirect từ CMS cũ</li>
-          <li data-vi="CMS-driven content: page-builder cho Landing Page, Form Builder" data-en="CMS-driven content: Landing Page builder, Form Builder">CMS-driven content: page-builder cho Landing Page, Form Builder</li>
-          <li data-vi="E-commerce: luồng chọn hình thức học Hybrid tại checkout" data-en="E-commerce: hybrid study-mode selection at checkout">E-commerce: luồng chọn hình thức học Hybrid tại checkout</li>
-          <li data-vi="Bảo mật & hiệu năng: vá CVE, đồng bộ ISR cache" data-en="Security & performance: patched CVEs, synchronized ISR cache">Bảo mật &amp; hiệu năng: vá CVE, đồng bộ ISR cache</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="detail-section">
-    <div class="container">
-      <h2 data-vi="Quy trình làm việc" data-en="Process">Quy trình làm việc</h2>
-      <p data-vi="Bắt đầu bằng việc làm rõ phạm vi migrate, các luồng nội dung và yêu cầu redirect; sau đó chia thành các hạng mục có tiêu chí chấp nhận để engineering triển khai và kiểm tra. Các thay đổi được rà soát qua QA/UAT, phối hợp release và theo dõi sau go-live để xử lý các vấn đề phát sinh trong luồng truy cập và nội dung." data-en="The work started by clarifying migration scope, content flows, and redirect requirements, then breaking them into deliverable items with acceptance criteria. Changes were reviewed through QA/UAT, coordinated for release, and monitored after go-live to address issues in access and content flows.">Bắt đầu bằng việc làm rõ phạm vi migrate, các luồng nội dung và yêu cầu redirect; sau đó chia thành các hạng mục có tiêu chí chấp nhận để engineering triển khai và kiểm tra. Các thay đổi được rà soát qua QA/UAT, phối hợp release và theo dõi sau go-live để xử lý các vấn đề phát sinh trong luồng truy cập và nội dung.</p>
-    </div>
-  </section>
-
-  <section class="detail-section">
-    <div class="container">
-      <h2 data-vi="Quyết định quan trọng" data-en="Key decisions">Quyết định quan trọng</h2>
-      <p data-vi="Website được tách khỏi hệ thống vận hành để các luồng nội dung và tuyển sinh có thể được triển khai độc lập. Nội dung được đưa về CMS để đội nội dung quản lý landing page và form linh hoạt hơn; pipeline redirect được chuẩn hoá để hỗ trợ chuyển đổi nội dung và duy trì trải nghiệm truy cập ổn định." data-en="The website was separated from the operations system so admissions and content flows could be delivered independently. Content was brought into the CMS to give the content team more flexibility over landing pages and forms, while the redirect pipeline was standardized to support the content transition and a stable access experience.">Website được tách khỏi hệ thống vận hành để các luồng nội dung và tuyển sinh có thể được triển khai độc lập. Nội dung được đưa về CMS để đội nội dung quản lý landing page và form linh hoạt hơn; pipeline redirect được chuẩn hoá để hỗ trợ chuyển đổi nội dung và duy trì trải nghiệm truy cập ổn định.</p>
-    </div>
-  </section>
-
-  <section class="detail-section">
-    <div class="container">
-      <h2 data-vi="Kết quả bàn giao" data-en="Deliverables">Kết quả bàn giao</h2>
+      <h2 data-vi="Vấn đề và cách giải quyết" data-en="Problems and how I solved them">Vấn đề và cách giải quyết</h2>
       <ul>
-        <li data-vi="Redirect/proxy pipeline: chuẩn hoá redirect từ CMS cũ, fix loopback fallback, dọn dẹp legacy redirect map" data-en="Redirect/proxy pipeline: standardized redirects from the legacy CMS, fixed loopback fallback, cleaned up the legacy redirect map">Redirect/proxy pipeline: chuẩn hoá redirect từ CMS cũ, fix loopback fallback, dọn dẹp legacy redirect map</li>
-        <li data-vi="CMS-driven content: page-builder cho Landing Page, Form Builder, render nội dung trực tiếp từ CMS Product" data-en="CMS-driven content: Landing Page builder, Form Builder, rendering content directly from the CMS Product model">CMS-driven content: page-builder cho Landing Page, Form Builder, render nội dung trực tiếp từ CMS Product</li>
-        <li data-vi="E-commerce: luồng chọn hình thức học Hybrid (Online/Offline) tại checkout" data-en="E-commerce: hybrid (online/offline) study-mode selection at checkout">E-commerce: luồng chọn hình thức học Hybrid (Online/Offline) tại checkout</li>
-        <li data-vi="Release management: chủ trì nhiều đợt promote dev → main go-live" data-en="Release management: led multiple dev → main go-live promotions">Release management: chủ trì nhiều đợt promote dev → main go-live</li>
+        <li data-vi="Link cũ có nguy cơ hỏng. Mình chuẩn hoá toàn bộ chuyển hướng từ CMS cũ để người dùng và công cụ tìm kiếm vẫn tới đúng trang." data-en="Old links risked breaking. I standardized every redirect from the legacy CMS so users and search engines still land on the right page.">Link cũ có nguy cơ hỏng. Mình chuẩn hoá toàn bộ chuyển hướng từ CMS cũ để người dùng và công cụ tìm kiếm vẫn tới đúng trang.</li>
+        <li data-vi="Đội nội dung phụ thuộc kỹ sư. Landing page và form đăng ký nay dựng ngay trong CMS, không cần kỹ sư cho từng chiến dịch." data-en="The content team depended on engineers. Landing pages and sign-up forms are now built in the CMS, with no engineer needed per campaign.">Đội nội dung phụ thuộc kỹ sư. Landing page và form đăng ký nay dựng ngay trong CMS, không cần kỹ sư cho từng chiến dịch.</li>
+        <li data-vi="Thông tin khóa học lệch giữa website và vận hành. Trang khóa học nay lấy trực tiếp từ dữ liệu sản phẩm trong CMS." data-en="Course details drifted between the website and operations. Course pages now read directly from the product data in the CMS.">Thông tin khóa học lệch giữa website và vận hành. Trang khóa học nay lấy trực tiếp từ dữ liệu sản phẩm trong CMS.</li>
+        <li data-vi="Học viên khóa Hybrid không chọn được hình thức học. Mình thêm bước chọn Online/Offline ngay tại thanh toán." data-en="Hybrid-course learners could not choose a study mode. I added an Online/Offline choice at checkout.">Học viên khóa Hybrid không chọn được hình thức học. Mình thêm bước chọn Online/Offline ngay tại thanh toán.</li>
       </ul>
     </div>
   </section>
 
   <section class="detail-section">
     <div class="container">
-      <h2 data-vi="Ảnh minh họa" data-en="Screenshots">Ảnh minh họa</h2>
-      <div class="screenshot-note" data-vi="Case study này tập trung vào phạm vi, quy trình và tác động của việc triển khai; ảnh giao diện không được công bố để tránh hiển thị dữ liệu nội dung và vận hành." data-en="This case study focuses on scope, delivery practice, and impact; interface images are not published to avoid exposing content and operational data.">
-        Case study này tập trung vào phạm vi, quy trình và tác động của việc triển khai; ảnh giao diện không được công bố để tránh hiển thị dữ liệu nội dung và vận hành.
-      </div>
+      <h2 data-vi="Cách làm" data-en="How I worked">Cách làm</h2>
+      <p data-vi="Mình bắt đầu bằng việc làm rõ phạm vi chuyển đổi, các luồng nội dung và danh sách link cần giữ; chia thành hạng mục có tiêu chí nghiệm thu; rà soát qua UAT trước mỗi đợt release và theo dõi sau go-live để xử lý vấn đề phát sinh ở luồng truy cập và nội dung." data-en="I started by pinning down the migration scope, the content flows, and the list of links to preserve; split the work into items with acceptance criteria; reviewed each through UAT before release and monitored after go-live to handle issues in traffic and content flows.">Mình bắt đầu bằng việc làm rõ phạm vi chuyển đổi, các luồng nội dung và danh sách link cần giữ; chia thành hạng mục có tiêu chí nghiệm thu; rà soát qua UAT trước mỗi đợt release và theo dõi sau go-live để xử lý vấn đề phát sinh ở luồng truy cập và nội dung.</p>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <h2 data-vi="Quyết định quan trọng" data-en="Key decisions">Quyết định quan trọng</h2>
+      <ul>
+        <li data-vi="Tách website khỏi hệ thống vận hành để nội dung và tuyển sinh được triển khai độc lập, không chờ lịch release của hệ thống nội bộ." data-en="Separate the website from the operations system so content and admissions ship independently of the internal system&#x27;s release schedule.">Tách website khỏi hệ thống vận hành để nội dung và tuyển sinh được triển khai độc lập, không chờ lịch release của hệ thống nội bộ.</li>
+        <li data-vi="Đưa nội dung về CMS để đội nội dung tự quản lý landing page và form." data-en="Move content into the CMS so the content team manages landing pages and forms itself.">Đưa nội dung về CMS để đội nội dung tự quản lý landing page và form.</li>
+        <li data-vi="Chuẩn hoá chuyển hướng trước khi chuyển nền tảng, để không mất lượt truy cập từ link cũ." data-en="Standardize redirects before the platform move, so no traffic from old links is lost.">Chuẩn hoá chuyển hướng trước khi chuyển nền tảng, để không mất lượt truy cập từ link cũ.</li>
+      </ul>
     </div>
   </section>
 
   <section class="detail-section">
     <div class="container">
       <h2 data-vi="Kết quả" data-en="Outcome">Kết quả</h2>
-      <p data-vi="Tách website tuyển sinh khỏi hệ thống vận hành nội bộ và chuẩn hoá pipeline redirect, hỗ trợ quá trình chuyển đổi nội dung và release ổn định hơn." data-en="Separated the admissions website from the internal operations system and standardized the redirect pipeline, supporting a more stable content migration and release process.">Tách website tuyển sinh khỏi hệ thống vận hành nội bộ và chuẩn hoá pipeline redirect, hỗ trợ quá trình chuyển đổi nội dung và release ổn định hơn.</p>
+      <p data-vi="Website tuyển sinh vận hành độc lập với hệ thống nội bộ. Đội nội dung tự quản lý landing page và form, và link cũ tiếp tục hoạt động sau khi chuyển nền tảng." data-en="The admissions website runs independently of the internal system. The content team manages landing pages and forms on its own, and old links keep working after the move.">Website tuyển sinh vận hành độc lập với hệ thống nội bộ. Đội nội dung tự quản lý landing page và form, và link cũ tiếp tục hoạt động sau khi chuyển nền tảng.</p>
     </div>
   </section>
 
   <section class="detail-section">
     <div class="container">
       <h2 data-vi="Bài học rút ra" data-en="Lessons learned">Bài học rút ra</h2>
-      <p data-vi="Migrate website hiệu quả cần kết hợp quản trị nội dung, redirect và release thành một luồng thống nhất. Làm rõ ownership, tiêu chí kiểm tra và kế hoạch theo dõi sau release giúp giảm rủi ro khi chuyển đổi nội dung và cải thiện khả năng vận hành độc lập." data-en="Effective website migration brings content governance, redirects, and release into one coherent flow. Clarifying ownership, test criteria, and post-release monitoring reduces risk during content transition and improves the ability to operate independently.">Migrate website hiệu quả cần kết hợp quản trị nội dung, redirect và release thành một luồng thống nhất. Làm rõ ownership, tiêu chí kiểm tra và kế hoạch theo dõi sau release giúp giảm rủi ro khi chuyển đổi nội dung và cải thiện khả năng vận hành độc lập.</p>
+      <p data-vi="Chuyển đổi website là một bài toán chung của nội dung, chuyển hướng và release, không phải ba việc riêng. Chốt trước ai chịu trách nhiệm từng phần, kiểm tra gì trước release và theo dõi gì sau release giúp đợt chuyển đổi ít rủi ro hơn." data-en="A website migration is one problem spanning content, redirects, and release, not three separate jobs. Agreeing up front who owns each part, what gets checked before release, and what gets watched afterwards makes the move far less risky.">Chuyển đổi website là một bài toán chung của nội dung, chuyển hướng và release, không phải ba việc riêng. Chốt trước ai chịu trách nhiệm từng phần, kiểm tra gì trước release và theo dõi gì sau release giúp đợt chuyển đổi ít rủi ro hơn.</p>
     </div>
   </section>
 </main>

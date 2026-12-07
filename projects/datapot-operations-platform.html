@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nền tảng vận hành đào tạo nghề — Case Study | Phạm Thị Thùy Giang</title>
-<meta name="description" content="Case study: nền tảng vận hành dạng event-driven modular monolith cho trung tâm đào tạo nghề. Business Analyst: Phạm Thị Thùy Giang.">
+<title>Nền tảng vận hành trung tâm đào tạo — Case Study | Phạm Thị Thùy Giang</title>
+<meta name="description" content="Case study: nền tảng vận hành thay cho hệ thống Power Apps của Datapot. Business Analyst, product owner: Phạm Thị Thùy Giang.">
 <link rel="canonical" href="https://giangptt-datapot.github.io/projects/datapot-operations-platform.html">
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%234b6650'/%3E%3Ctext x='50' y='66' font-size='42' font-family='Georgia, serif' fill='%23faf7f0' text-anchor='middle'%3ETG%3C/text%3E%3C/svg%3E">
@@ -40,111 +40,73 @@
   <section class="detail-hero">
     <div class="container">
       <a class="detail-back" href="/projects.html" data-vi="← Quay lại tất cả dự án" data-en="← Back to all projects">← Quay lại tất cả dự án</a>
-      <p class="eyebrow" data-vi="Sản phẩm vận hành · EdTech" data-en="Operations product · EdTech">Sản phẩm vận hành · EdTech</p>
-      <h1 data-vi="Nền tảng vận hành cho trung tâm đào tạo nghề" data-en="Vocational-training operations platform">Nền tảng vận hành cho trung tâm đào tạo nghề</h1>
+      <p class="eyebrow" data-vi="Sản phẩm vận hành · Datapot" data-en="Operations product · Datapot">Sản phẩm vận hành · Datapot</p>
+      <h1 data-vi="Nền tảng vận hành cho trung tâm đào tạo" data-en="Training-center operations platform">Nền tảng vận hành cho trung tâm đào tạo</h1>
       <div class="detail-meta">
-        <span data-vi="Vai trò: Business Analyst · Delivery contributor" data-en="Role: Business Analyst · Delivery contributor">Vai trò: Business Analyst · Delivery contributor</span>
-        <span data-vi="Thời gian: 02/2026 – hiện tại" data-en="Timeline: Feb 2026 – present">Thời gian: 02/2026 – hiện tại</span>
+        <span data-vi="Vai trò: Business Analyst · Product owner · Triển khai" data-en="Role: Business Analyst · Product owner · Implementation">Vai trò: Business Analyst · Product owner · Triển khai</span>
+        <span data-vi="Thời gian: 07/2025 – hiện tại" data-en="Timeline: Jul 2025 – present">Thời gian: 07/2025 – hiện tại</span>
       </div>
-      <p class="detail-summary" data-vi="Nền tảng vận hành dạng event-driven modular monolith cho trung tâm đào tạo nghề — LMS, Trainer/Learner Portal, CRM, CMS." data-en="An event-driven modular-monolith operations platform for a vocational-training center — LMS, Trainer/Learner Portal, CRM, CMS.">
-        Nền tảng vận hành dạng event-driven modular monolith cho trung tâm đào tạo nghề — LMS, Trainer/Learner Portal, CRM, CMS.
-      </p>
+      <p class="detail-summary" data-vi="Nền tảng thay cho hệ thống Power Apps của Datapot: lớp học, cổng giảng viên và học viên, CRM, đơn hàng – tài chính và quản trị nội dung trên một hệ thống." data-en="The platform that replaced Datapot&#x27;s Power Apps system: classes, trainer and learner portals, CRM, orders and finance, and content management in one system.">Nền tảng thay cho hệ thống Power Apps của Datapot: lớp học, cổng giảng viên và học viên, CRM, đơn hàng – tài chính và quản trị nội dung trên một hệ thống.</p>
     </div>
   </section>
 
   <section class="detail-section">
     <div class="container">
-      <h2 data-vi="Tổng quan" data-en="Overview">Tổng quan</h2>
-      <p data-vi="Đây là hệ thống trung tâm để vận hành một trung tâm đào tạo nghề — từ quản lý lớp học, điểm danh, học viên, giảng viên đến CRM cho tuyển sinh. Tôi tham gia với vai trò Business Analyst và delivery contributor, kết nối yêu cầu vận hành với các hạng mục được triển khai trên hệ thống." data-en="This is the central system for running a vocational-training center—from class management, attendance, learners, and trainers to an admissions CRM. I contribute as a Business Analyst and delivery contributor, connecting operating requirements to work implemented in the system.">
-        Đây là hệ thống trung tâm để vận hành một trung tâm đào tạo nghề — từ quản lý lớp học, điểm danh, học viên, giảng viên đến CRM cho tuyển sinh. Tôi tham gia với vai trò Business Analyst và delivery contributor, kết nối yêu cầu vận hành với các hạng mục được triển khai trên hệ thống.
-      </p>
+      <h2 data-vi="Bối cảnh" data-en="Context">Bối cảnh</h2>
+      <p data-vi="Datapot là trung tâm đào tạo về dữ liệu. Khi mình vào công ty (07/2025), vận hành đào tạo chạy trên Power Apps cùng bảng tính và thao tác thủ công: điểm danh ghi tay, dữ liệu học viên – lớp – đơn hàng nằm rải rác, mỗi bộ phận nhìn một phần và phải đối soát lại với nhau. Từ 02/2026 công ty xây nền tảng vận hành mới để thay thế." data-en="Datapot is a data-skills training center. When I joined (July 2025), training operations ran on Power Apps plus spreadsheets and manual steps: attendance was recorded by hand, learner, class, and order data lived in separate places, and each team saw only part of the picture and had to reconcile with the others. From February 2026 the company built a new operations platform to replace it.">Datapot là trung tâm đào tạo về dữ liệu. Khi mình vào công ty (07/2025), vận hành đào tạo chạy trên Power Apps cùng bảng tính và thao tác thủ công: điểm danh ghi tay, dữ liệu học viên – lớp – đơn hàng nằm rải rác, mỗi bộ phận nhìn một phần và phải đối soát lại với nhau. Từ 02/2026 công ty xây nền tảng vận hành mới để thay thế.</p>
     </div>
   </section>
 
   <section class="detail-section">
     <div class="container">
-      <h2 data-vi="Bối cảnh kinh doanh" data-en="Business context">Bối cảnh kinh doanh</h2>
-      <p data-vi="Trung tâm đào tạo cần một nền tảng vận hành hợp nhất — lớp học, điểm danh, học viên, giảng viên, CRM — thay vì rời rạc qua nhiều công cụ và quy trình thủ công. Hệ thống được xây dựng theo kiến trúc event-driven modular monolith để các phân hệ (LMS, Portal, CRM, CMS) có thể phát triển độc lập nhưng vẫn đồng bộ dữ liệu." data-en="The training center needed one unified operations platform — classes, attendance, learners, trainers, CRM — instead of fragmented tools and manual processes. The system follows an event-driven modular-monolith architecture so its modules (LMS, Portal, CRM, CMS) can evolve independently while staying in sync.">
-        Trung tâm đào tạo cần một nền tảng vận hành hợp nhất — lớp học, điểm danh, học viên, giảng viên, CRM — thay vì rời rạc qua nhiều công cụ và quy trình thủ công. Hệ thống được xây dựng theo kiến trúc event-driven modular monolith để các phân hệ (LMS, Portal, CRM, CMS) có thể phát triển độc lập nhưng vẫn đồng bộ dữ liệu.
-      </p>
+      <h2 data-vi="Vai trò của mình" data-en="My role">Vai trò của mình</h2>
+      <p data-vi="Giai đoạn Power Apps (07/2025 – 02/2026): mình khảo sát quy trình của điều phối, giảng viên, kinh doanh và kế toán, viết yêu cầu và chạy kiểm thử/UAT. Giai đoạn nền tảng mới (02/2026 – nay): mình làm chủ phạm vi hệ thống — quyết định thứ tự ưu tiên, viết đặc tả, thiết kế quy trình và phân quyền, trực tiếp triển khai tính năng cùng kỹ sư, chạy UAT theo vai trò và chủ trì release." data-en="Power Apps period (Jul 2025 – Feb 2026): I surveyed how coordinators, trainers, sales, and accounting worked, wrote requirements, and ran testing/UAT. New-platform period (Feb 2026 – now): I own the system&#x27;s scope — setting priorities, writing specs, designing processes and permissions, implementing features alongside engineers, running role-based UAT, and leading releases.">Giai đoạn Power Apps (07/2025 – 02/2026): mình khảo sát quy trình của điều phối, giảng viên, kinh doanh và kế toán, viết yêu cầu và chạy kiểm thử/UAT. Giai đoạn nền tảng mới (02/2026 – nay): mình làm chủ phạm vi hệ thống — quyết định thứ tự ưu tiên, viết đặc tả, thiết kế quy trình và phân quyền, trực tiếp triển khai tính năng cùng kỹ sư, chạy UAT theo vai trò và chủ trì release.</p>
     </div>
   </section>
 
   <section class="detail-section">
     <div class="container">
-      <h2 data-vi="Bài toán" data-en="Problem">Bài toán</h2>
-      <p data-vi="Làm sao để lớp học, điểm danh (bao gồm điểm danh tự động qua Microsoft Teams), bài tập và hồ sơ học viên/giảng viên vận hành trên một hệ thống duy nhất, đủ tin cậy cho việc sử dụng hằng ngày, thay vì các bảng tính và quy trình thủ công rời rạc." data-en="How to run classes, attendance (including automated attendance via Microsoft Teams), assignments, and learner/trainer records on one reliable system for daily use — replacing scattered spreadsheets and manual processes.">
-        Làm sao để lớp học, điểm danh (bao gồm điểm danh tự động qua Microsoft Teams), bài tập và hồ sơ học viên/giảng viên vận hành trên một hệ thống duy nhất, đủ tin cậy cho việc sử dụng hằng ngày, thay vì các bảng tính và quy trình thủ công rời rạc.
-      </p>
-    </div>
-  </section>
-
-  <section class="detail-section">
-    <div class="container detail-two-col">
-      <div>
-        <h2 data-vi="Vai trò của mình" data-en="My role">Vai trò của mình</h2>
-        <p data-vi="Phân tích nghiệp vụ và audit hệ thống, sau đó trực tiếp tham gia xây dựng tính năng trên hệ thống thật — từ đặc tả yêu cầu đến triển khai production." data-en="Business analysis and system audits, then hands-on feature development on the live system — from requirements to production deployment.">
-          Phân tích nghiệp vụ và audit hệ thống, sau đó trực tiếp tham gia xây dựng tính năng trên hệ thống thật — từ đặc tả yêu cầu đến triển khai production.
-        </p>
-      </div>
-      <div>
-        <h2 data-vi="Trách nhiệm chính" data-en="Responsibilities">Trách nhiệm chính</h2>
-        <ul>
-          <li data-vi="Learner Portal: dashboard, lịch học calendar (day/week/month), ghi nhận điểm danh & bài tập" data-en="Learner Portal: dashboard, calendar view (day/week/month), attendance & assignment tracking">Learner Portal: dashboard, lịch học calendar (day/week/month), ghi nhận điểm danh &amp; bài tập</li>
-          <li data-vi="Trainer Portal: session detail, tái tổ chức tab, tối ưu responsive mobile" data-en="Trainer Portal: session detail, tab reorganization, mobile-responsive optimization">Trainer Portal: session detail, tái tổ chức tab, tối ưu responsive mobile</li>
-          <li data-vi="Tích hợp Microsoft Teams/Graph cho điểm danh tự động" data-en="Microsoft Teams/Graph integration for automated attendance">Tích hợp Microsoft Teams/Graph cho điểm danh tự động</li>
-          <li data-vi="CRM: bộ lọc Leads, tối ưu index cho lead-pool" data-en="CRM: lead filters, indexing optimization for the lead pool">CRM: bộ lọc Leads, tối ưu index cho lead-pool</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="detail-section">
-    <div class="container">
-      <h2 data-vi="Quy trình làm việc" data-en="Process">Quy trình làm việc</h2>
-      <p data-vi="Làm rõ nhu cầu vận hành và các luồng dữ liệu trước khi chia nhỏ phạm vi thành issue, flow và acceptance criteria. Trong quá trình triển khai, tôi phối hợp với engineering để làm rõ các trường hợp biên, kiểm tra luồng end-to-end qua QA/UAT, hỗ trợ điều phối release và ghi nhận phản hồi sau production cho các vòng cải tiến tiếp theo." data-en="I clarified operating needs and data flows before breaking the scope into issues, flows, and acceptance criteria. During delivery, I worked with engineering to resolve edge cases, checked end-to-end flows through QA/UAT, supported release coordination, and captured production feedback for subsequent iterations.">Làm rõ nhu cầu vận hành và các luồng dữ liệu trước khi chia nhỏ phạm vi thành issue, flow và acceptance criteria. Trong quá trình triển khai, tôi phối hợp với engineering để làm rõ các trường hợp biên, kiểm tra luồng end-to-end qua QA/UAT, hỗ trợ điều phối release và ghi nhận phản hồi sau production cho các vòng cải tiến tiếp theo.</p>
-    </div>
-  </section>
-
-  <section class="detail-section">
-    <div class="container">
-      <h2 data-vi="Quyết định quan trọng" data-en="Key decisions">Quyết định quan trọng</h2>
-      <p data-vi="Ưu tiên hợp nhất các luồng vận hành hằng ngày trên một nền tảng, đồng thời giữ các phân hệ LMS, Portal, CRM và CMS có thể phát triển độc lập nhưng đồng bộ dữ liệu. Với các tính năng có nhiều vai trò sử dụng, phạm vi được làm rõ theo role, trạng thái và điều kiện chấp nhận để giảm khoảng trống giữa quy trình và cách hệ thống vận hành." data-en="The work prioritized unifying daily operating flows on one platform while allowing the LMS, Portal, CRM, and CMS modules to evolve independently and remain synchronized. For features used by multiple roles, scope was clarified by role, state, and acceptance conditions to narrow the gap between the process and how the system operates.">Ưu tiên hợp nhất các luồng vận hành hằng ngày trên một nền tảng, đồng thời giữ các phân hệ LMS, Portal, CRM và CMS có thể phát triển độc lập nhưng đồng bộ dữ liệu. Với các tính năng có nhiều vai trò sử dụng, phạm vi được làm rõ theo role, trạng thái và điều kiện chấp nhận để giảm khoảng trống giữa quy trình và cách hệ thống vận hành.</p>
-    </div>
-  </section>
-
-  <section class="detail-section">
-    <div class="container">
-      <h2 data-vi="Kết quả bàn giao" data-en="Deliverables">Kết quả bàn giao</h2>
+      <h2 data-vi="Vấn đề và cách giải quyết" data-en="Problems and how I solved them">Vấn đề và cách giải quyết</h2>
       <ul>
-        <li data-vi="Learner Portal: dashboard, lịch học calendar, ghi nhận điểm danh & bài tập (epic đa giai đoạn)" data-en="Learner Portal: dashboard, calendar view, attendance & assignment tracking (multi-phase epic)">Learner Portal: dashboard, lịch học calendar, ghi nhận điểm danh &amp; bài tập (epic đa giai đoạn)</li>
-        <li data-vi="Tích hợp Microsoft Teams/Graph: đồng bộ điểm danh qua callRecords/attendanceRecords, xử lý matching meeting-organizer, bootstrap subscription" data-en="Microsoft Teams/Graph integration: attendance sync via callRecords/attendanceRecords, meeting-organizer matching, subscription bootstrap">Tích hợp Microsoft Teams/Graph: đồng bộ điểm danh qua callRecords/attendanceRecords, xử lý matching meeting-organizer, bootstrap subscription</li>
-        <li data-vi="CI/CD & hạ tầng: xử lý race condition Postgres readiness, drizzle-kit migrate, serialize VM run-command" data-en="CI/CD & infrastructure: fixing Postgres readiness race conditions, drizzle-kit migrations, serializing VM run-commands">CI/CD &amp; hạ tầng: xử lý race condition Postgres readiness, drizzle-kit migrate, serialize VM run-command</li>
-        <li data-vi="CMS/MCP & RBAC: mở rộng write surface, fix phân quyền finance" data-en="CMS/MCP & RBAC: extended the write surface, fixed finance permission issues">CMS/MCP &amp; RBAC: mở rộng write surface, fix phân quyền finance</li>
+        <li data-vi="Điểm danh lớp online phải ghi tay. Mình đặc tả và triển khai đồng bộ điểm danh từ buổi họp Microsoft Teams, rồi gom điểm danh và bài tập về một lưới học viên × buổi để giảng viên chỉ cần xác nhận." data-en="Online-class attendance was recorded by hand. I specified and implemented attendance sync from Microsoft Teams meetings, then brought attendance and assignments into one learner × session grid that trainers only need to confirm.">Điểm danh lớp online phải ghi tay. Mình đặc tả và triển khai đồng bộ điểm danh từ buổi họp Microsoft Teams, rồi gom điểm danh và bài tập về một lưới học viên × buổi để giảng viên chỉ cần xác nhận.</li>
+        <li data-vi="Học viên phải hỏi điều phối để biết tiến độ. Mình làm Learner Portal: lịch học, điểm danh, bài tập và điều kiện Đạt, để học viên tự theo dõi." data-en="Learners had to ask coordinators about their progress. I built the Learner Portal: schedule, attendance, assignments, and the pass rule, so learners can track it themselves.">Học viên phải hỏi điều phối để biết tiến độ. Mình làm Learner Portal: lịch học, điểm danh, bài tập và điều kiện Đạt, để học viên tự theo dõi.</li>
+        <li data-vi="Một người có nhiều hồ sơ làm lệch lịch sử học và tài khoản. Mình rà soát mọi nơi hệ thống dùng hồ sơ người và đưa ra luồng gộp hồ sơ an toàn." data-en="One person with several profiles broke learning history and accounts. I audited every place the system uses a person profile and delivered a safe profile-merge flow.">Một người có nhiều hồ sơ làm lệch lịch sử học và tài khoản. Mình rà soát mọi nơi hệ thống dùng hồ sơ người và đưa ra luồng gộp hồ sơ an toàn.</li>
+        <li data-vi="Quyền trên giao diện lệch với quy tắc nghiệp vụ. Mình chạy UAT theo từng vai trò — kinh doanh, marketing, điều phối, kế toán, giảng viên — ghi nhận từng điểm lệch và theo tới khi sửa xong." data-en="On-screen permissions drifted from business rules. I ran UAT role by role — sales, marketing, coordination, accounting, trainers — logged every gap and followed each one to a fix.">Quyền trên giao diện lệch với quy tắc nghiệp vụ. Mình chạy UAT theo từng vai trò — kinh doanh, marketing, điều phối, kế toán, giảng viên — ghi nhận từng điểm lệch và theo tới khi sửa xong.</li>
+        <li data-vi="Chứng nhận khó chia sẻ và không thu hồi được. Mình thiết kế luồng chứng nhận mới: mỗi chứng nhận có trang riêng, học viên chủ động chia sẻ, bộ phận vận hành thu hồi khi cần." data-en="Certificates were hard to share and could not be revoked. I designed the new certificate flow: each certificate has its own page, learners choose to share it, and operations can revoke it.">Chứng nhận khó chia sẻ và không thu hồi được. Mình thiết kế luồng chứng nhận mới: mỗi chứng nhận có trang riêng, học viên chủ động chia sẻ, bộ phận vận hành thu hồi khi cần.</li>
+        <li data-vi="Quy tắc CRM và đơn hàng chưa rõ: ai được ghi nhận nguồn lead, khi nào chuyển lead, báo giá và giảm giá cần ai duyệt. Mình làm rõ với từng bộ phận rồi đưa quy tắc vào hệ thống." data-en="CRM and order rules were unclear: who gets credit for a lead, when a lead is reassigned, who approves quotes and discounts. I clarified them with each team and built the rules into the system.">Quy tắc CRM và đơn hàng chưa rõ: ai được ghi nhận nguồn lead, khi nào chuyển lead, báo giá và giảm giá cần ai duyệt. Mình làm rõ với từng bộ phận rồi đưa quy tắc vào hệ thống.</li>
       </ul>
     </div>
   </section>
 
   <section class="detail-section">
     <div class="container">
-      <h2 data-vi="Ảnh minh họa" data-en="Screenshots">Ảnh minh họa</h2>
-      <div class="screenshot-note" data-vi="Case study này mô tả các luồng vận hành và cách triển khai; ảnh giao diện không được công bố để tránh hiển thị dữ liệu vận hành." data-en="This case study documents the operating flows and delivery approach; interface images are not published to avoid exposing operational data.">
-        Case study này mô tả các luồng vận hành và cách triển khai; ảnh giao diện không được công bố để tránh hiển thị dữ liệu vận hành.
-      </div>
+      <h2 data-vi="Cách làm" data-en="How I worked">Cách làm</h2>
+      <p data-vi="Mỗi hạng mục bắt đầu từ vấn đề của người vận hành, không phải từ một màn hình. Mình viết thành issue có phạm vi, luồng xử lý và tiêu chí nghiệm thu theo vai trò và trạng thái; vẽ sơ đồ quy trình khi nhiều bộ phận cùng tham gia; triển khai hoặc phối hợp kỹ sư triển khai; rồi kiểm tra end-to-end bằng UAT theo vai trò trước khi release và ghi nhận phản hồi sau production cho vòng sau." data-en="Every item starts from an operator&#x27;s problem, not from a screen. I write it up as an issue with scope, flows, and acceptance criteria by role and state; draw the process when several teams are involved; implement it or work with engineers who do; then check it end to end with role-based UAT before release and capture production feedback for the next round.">Mỗi hạng mục bắt đầu từ vấn đề của người vận hành, không phải từ một màn hình. Mình viết thành issue có phạm vi, luồng xử lý và tiêu chí nghiệm thu theo vai trò và trạng thái; vẽ sơ đồ quy trình khi nhiều bộ phận cùng tham gia; triển khai hoặc phối hợp kỹ sư triển khai; rồi kiểm tra end-to-end bằng UAT theo vai trò trước khi release và ghi nhận phản hồi sau production cho vòng sau.</p>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <h2 data-vi="Quyết định quan trọng" data-en="Key decisions">Quyết định quan trọng</h2>
+      <ul>
+        <li data-vi="Gộp hồ sơ: mình chọn phương án đơn giản — chuyển mọi liên kết về hồ sơ được giữ lại và giữ nguyên dữ liệu lịch sử — thay vì hợp nhất từng trường, để giảm rủi ro sai dữ liệu." data-en="Profile merge: I chose the simple option — repoint every link to the profile being kept and leave historical data untouched — instead of merging field by field, to reduce the risk of corrupting data.">Gộp hồ sơ: mình chọn phương án đơn giản — chuyển mọi liên kết về hồ sơ được giữ lại và giữ nguyên dữ liệu lịch sử — thay vì hợp nhất từng trường, để giảm rủi ro sai dữ liệu.</li>
+        <li data-vi="Phân quyền: “duyệt” chỉ dùng cho việc duyệt thật. Nhân viên sửa dữ liệu của chính mình bằng quyền ghi, không cần quyền duyệt." data-en="Permissions: “approve” is reserved for real approvals. Staff edit their own records with write permission, not approve permission.">Phân quyền: “duyệt” chỉ dùng cho việc duyệt thật. Nhân viên sửa dữ liệu của chính mình bằng quyền ghi, không cần quyền duyệt.</li>
+        <li data-vi="Chứng nhận: riêng tư theo mặc định, học viên là người quyết định chia sẻ." data-en="Certificates: private by default, and the learner decides when to share.">Chứng nhận: riêng tư theo mặc định, học viên là người quyết định chia sẻ.</li>
+      </ul>
     </div>
   </section>
 
   <section class="detail-section">
     <div class="container">
       <h2 data-vi="Kết quả" data-en="Outcome">Kết quả</h2>
-      <p data-vi="Hợp nhất các luồng vận hành cốt lõi — lớp học, điểm danh, học viên, giảng viên, CRM — trên một nền tảng duy nhất, giảm phụ thuộc vào thao tác và đối soát thủ công." data-en="Unified the core operating flows — classes, attendance, learners, trainers, CRM — onto a single platform, reducing reliance on manual work and reconciliation.">Hợp nhất các luồng vận hành cốt lõi — lớp học, điểm danh, học viên, giảng viên, CRM — trên một nền tảng duy nhất, giảm phụ thuộc vào thao tác và đối soát thủ công.</p>
+      <p data-vi="Trung tâm vận hành lớp học, học viên, giảng viên, CRM và đơn hàng trên một nền tảng thay cho Power Apps và bảng tính. Điểm danh lớp online được ghi nhận tự động từ Teams, và học viên tự xem được tiến độ của mình." data-en="The center now runs classes, learners, trainers, CRM, and orders on one platform instead of Power Apps and spreadsheets. Online-class attendance is captured automatically from Teams, and learners can see their own progress.">Trung tâm vận hành lớp học, học viên, giảng viên, CRM và đơn hàng trên một nền tảng thay cho Power Apps và bảng tính. Điểm danh lớp online được ghi nhận tự động từ Teams, và học viên tự xem được tiến độ của mình.</p>
     </div>
   </section>
 
   <section class="detail-section">
     <div class="container">
       <h2 data-vi="Bài học rút ra" data-en="Lessons learned">Bài học rút ra</h2>
-      <p data-vi="Các hệ thống vận hành nhiều vai trò cần được mô tả bằng flow và acceptance criteria đủ rõ trước khi triển khai. Việc theo dõi liên tục từ requirement đến production giúp phát hiện sớm các điểm lệch giữa quy trình dự kiến, dữ liệu thực tế và trải nghiệm của người dùng." data-en="Multi-role operating systems need flows and acceptance criteria that are clear before delivery begins. Following work continuously from requirements to production helps surface gaps early between the intended process, real data, and the user experience.">Các hệ thống vận hành nhiều vai trò cần được mô tả bằng flow và acceptance criteria đủ rõ trước khi triển khai. Việc theo dõi liên tục từ requirement đến production giúp phát hiện sớm các điểm lệch giữa quy trình dự kiến, dữ liệu thực tế và trải nghiệm của người dùng.</p>
+      <p data-vi="UAT theo từng vai trò tìm ra những lỗi mà kiểm thử theo tính năng bỏ sót: phần lớn điểm lệch nằm ở quyền và phạm vi dữ liệu của từng vai, không nằm ở màn hình. Vì vậy mình viết tiêu chí nghiệm thu theo vai trò và trạng thái ngay từ đầu, trước khi bắt tay vào làm." data-en="Role-by-role UAT finds what feature-by-feature testing misses: most gaps sit in each role&#x27;s permissions and data scope, not in the screens. So I now write acceptance criteria by role and state up front, before any build starts.">UAT theo từng vai trò tìm ra những lỗi mà kiểm thử theo tính năng bỏ sót: phần lớn điểm lệch nằm ở quyền và phạm vi dữ liệu của từng vai, không nằm ở màn hình. Vì vậy mình viết tiêu chí nghiệm thu theo vai trò và trạng thái ngay từ đầu, trước khi bắt tay vào làm.</p>
     </div>
   </section>
 </main>

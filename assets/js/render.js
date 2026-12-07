@@ -37,13 +37,6 @@ export function renderChrome(lang) {
   }
 }
 
-function renderPortrait(lang) {
-  const frame = el("portrait-frame");
-  if (!frame || !profile.portraitUrl) return;
-  const alt = lang === "en" ? `Portrait of ${profile.name}` : `Ảnh chân dung ${profile.name}`;
-  frame.innerHTML = `<img src="${profile.portraitUrl}" alt="${alt}" width="480" height="600" loading="eager">`;
-}
-
 function renderHeroSocials(lang) {
   const container = el("hero-socials");
   if (!container) return;
@@ -58,7 +51,7 @@ function renderHeroSocials(lang) {
   const ctaSecondary = el("hero-cta-secondary");
   if (ctaSecondary) {
     if (profile.cvUrl) {
-      ctaSecondary.href = profile.cvUrl;
+      ctaSecondary.href = t(profile.cvUrl, lang);
       ctaSecondary.textContent = lang === "en" ? "Download CV" : "Tải CV";
       ctaSecondary.classList.remove("btn-muted");
       ctaSecondary.classList.add("btn-outline");
@@ -78,7 +71,6 @@ function renderHeroSocials(lang) {
 }
 
 export function renderHero(lang) {
-  renderPortrait(lang);
   renderHeroSocials(lang);
 }
 
@@ -328,7 +320,7 @@ export function renderArticles(lang) {
         <p class="article-category">${t(a.category, lang)}</p>
         <h3>${a.title}</h3>
         <p>${t(a.desc, lang)}</p>
-        <a href="${a.href}" target="_blank" rel="noopener">${t(a.cta, lang)} →</a>
+        ${a.href ? `<a href="${a.href}" target="_blank" rel="noopener">${t(a.cta, lang)} →</a>` : `<span class="work-meta">${t(a.cta, lang)}</span>`}
       </div>
     </article>`
     )
